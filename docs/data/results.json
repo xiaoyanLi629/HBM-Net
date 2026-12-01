@@ -1,0 +1,2770 @@
+{
+ "primary": [
+  {
+   "cohort": "OASIS-1",
+   "group": "Proposed",
+   "name": "HBM-Net (ours)",
+   "accuracy": [
+    60.4,
+    5.7
+   ],
+   "precision": [
+    52.3,
+    8.3
+   ],
+   "recall": [
+    51.8,
+    7.1
+   ],
+   "f1": [
+    50.8,
+    7.2
+   ],
+   "specificity": [
+    78.6,
+    2.9
+   ],
+   "auc": [
+    76.0,
+    5.4
+   ],
+   "delta": null,
+   "p": null,
+   "kind": "ours"
+  },
+  {
+   "cohort": "OASIS-1",
+   "group": "Multimodal",
+   "name": "CLIP-Fusion",
+   "accuracy": [
+    57.9,
+    5.8
+   ],
+   "precision": [
+    51.9,
+    10.1
+   ],
+   "recall": [
+    49.3,
+    6.4
+   ],
+   "f1": [
+    47.5,
+    6.7
+   ],
+   "specificity": [
+    77.3,
+    3.8
+   ],
+   "auc": [
+    73.8,
+    5.6
+   ],
+   "delta": [
+    0.026,
+    -0.016,
+    0.066
+   ],
+   "p": "0.203",
+   "kind": "deep"
+  },
+  {
+   "cohort": "OASIS-1",
+   "group": "Multimodal",
+   "name": "BLIP-Fusion",
+   "accuracy": [
+    57.1,
+    6.9
+   ],
+   "precision": [
+    50.4,
+    8.5
+   ],
+   "recall": [
+    47.9,
+    6.8
+   ],
+   "f1": [
+    47.0,
+    6.7
+   ],
+   "specificity": [
+    75.9,
+    3.9
+   ],
+   "auc": [
+    72.5,
+    5.7
+   ],
+   "delta": [
+    0.034,
+    -0.007,
+    0.074
+   ],
+   "p": "0.100",
+   "kind": "deep"
+  },
+  {
+   "cohort": "OASIS-1",
+   "group": "Multimodal",
+   "name": "Flamingo-Style",
+   "accuracy": [
+    56.2,
+    6.2
+   ],
+   "precision": [
+    48.4,
+    9.5
+   ],
+   "recall": [
+    47.0,
+    7.2
+   ],
+   "f1": [
+    45.4,
+    7.0
+   ],
+   "specificity": [
+    76.4,
+    3.9
+   ],
+   "auc": [
+    72.9,
+    6.2
+   ],
+   "delta": [
+    0.029,
+    -0.007,
+    0.067
+   ],
+   "p": "0.133",
+   "kind": "deep"
+  },
+  {
+   "cohort": "OASIS-1",
+   "group": "CNN",
+   "name": "EfficientNetV2-S",
+   "accuracy": [
+    57.4,
+    7.4
+   ],
+   "precision": [
+    51.8,
+    10.9
+   ],
+   "recall": [
+    51.0,
+    8.6
+   ],
+   "f1": [
+    48.9,
+    8.7
+   ],
+   "specificity": [
+    77.4,
+    4.2
+   ],
+   "auc": [
+    73.5,
+    6.2
+   ],
+   "delta": [
+    0.03,
+    -0.007,
+    0.069
+   ],
+   "p": "0.125",
+   "kind": "deep"
+  },
+  {
+   "cohort": "OASIS-1",
+   "group": "CNN",
+   "name": "ConvNeXt-Tiny",
+   "accuracy": [
+    58.4,
+    7.3
+   ],
+   "precision": [
+    55.1,
+    9.8
+   ],
+   "recall": [
+    53.2,
+    8.4
+   ],
+   "f1": [
+    50.9,
+    8.1
+   ],
+   "specificity": [
+    78.3,
+    3.8
+   ],
+   "auc": [
+    75.3,
+    7.1
+   ],
+   "delta": [
+    0.016,
+    -0.024,
+    0.057
+   ],
+   "p": "0.424",
+   "kind": "deep"
+  },
+  {
+   "cohort": "OASIS-1",
+   "group": "Transformer",
+   "name": "MaxViT-Tiny",
+   "accuracy": [
+    56.9,
+    7.1
+   ],
+   "precision": [
+    53.5,
+    10.9
+   ],
+   "recall": [
+    49.8,
+    8.1
+   ],
+   "f1": [
+    48.4,
+    8.0
+   ],
+   "specificity": [
+    77.4,
+    3.5
+   ],
+   "auc": [
+    74.6,
+    5.7
+   ],
+   "delta": [
+    0.024,
+    -0.016,
+    0.063
+   ],
+   "p": "0.227",
+   "kind": "deep"
+  },
+  {
+   "cohort": "OASIS-1",
+   "group": "Transformer",
+   "name": "Swin-Base",
+   "accuracy": [
+    55.5,
+    12.5
+   ],
+   "precision": [
+    52.5,
+    14.0
+   ],
+   "recall": [
+    53.3,
+    9.3
+   ],
+   "f1": [
+    49.5,
+    12.4
+   ],
+   "specificity": [
+    78.4,
+    4.6
+   ],
+   "auc": [
+    74.1,
+    8.7
+   ],
+   "delta": [
+    0.022,
+    -0.02,
+    0.065
+   ],
+   "p": "0.308",
+   "kind": "deep"
+  },
+  {
+   "cohort": "OASIS-1",
+   "group": "Transformer",
+   "name": "DeiT3-Base",
+   "accuracy": [
+    57.8,
+    6.8
+   ],
+   "precision": [
+    54.9,
+    10.0
+   ],
+   "recall": [
+    52.9,
+    8.3
+   ],
+   "f1": [
+    50.5,
+    8.0
+   ],
+   "specificity": [
+    78.3,
+    3.3
+   ],
+   "auc": [
+    74.3,
+    5.9
+   ],
+   "delta": [
+    0.024,
+    -0.013,
+    0.061
+   ],
+   "p": "0.216",
+   "kind": "deep"
+  },
+  {
+   "cohort": "OASIS-1",
+   "group": "Transformer",
+   "name": "ViT-Base",
+   "accuracy": [
+    55.7,
+    8.2
+   ],
+   "precision": [
+    52.5,
+    8.7
+   ],
+   "recall": [
+    51.5,
+    7.9
+   ],
+   "f1": [
+    48.7,
+    7.4
+   ],
+   "specificity": [
+    77.6,
+    3.6
+   ],
+   "auc": [
+    73.7,
+    5.4
+   ],
+   "delta": [
+    0.036,
+    -0.005,
+    0.079
+   ],
+   "p": "0.092",
+   "kind": "deep"
+  },
+  {
+   "cohort": "OASIS-1",
+   "group": "Transformer",
+   "name": "TransUNet-Style",
+   "accuracy": [
+    53.8,
+    7.6
+   ],
+   "precision": [
+    52.1,
+    6.6
+   ],
+   "recall": [
+    54.9,
+    7.5
+   ],
+   "f1": [
+    49.0,
+    6.7
+   ],
+   "specificity": [
+    78.2,
+    3.3
+   ],
+   "auc": [
+    73.4,
+    4.9
+   ],
+   "delta": [
+    0.041,
+    -0.002,
+    0.082
+   ],
+   "p": "0.063",
+   "kind": "deep"
+  },
+  {
+   "cohort": "OASIS-1",
+   "group": "Transformer",
+   "name": "ViT-Attn",
+   "accuracy": [
+    55.9,
+    7.6
+   ],
+   "precision": [
+    52.1,
+    8.0
+   ],
+   "recall": [
+    52.4,
+    7.4
+   ],
+   "f1": [
+    48.9,
+    6.6
+   ],
+   "specificity": [
+    77.9,
+    3.4
+   ],
+   "auc": [
+    73.4,
+    5.1
+   ],
+   "delta": [
+    0.031,
+    -0.009,
+    0.071
+   ],
+   "p": "0.136",
+   "kind": "deep"
+  },
+  {
+   "cohort": "OASIS-1",
+   "group": "Tabular",
+   "name": "LR (demographics)",
+   "accuracy": [
+    48.3,
+    7.6
+   ],
+   "precision": [
+    44.3,
+    6.9
+   ],
+   "recall": [
+    44.9,
+    7.0
+   ],
+   "f1": [
+    41.6,
+    6.8
+   ],
+   "specificity": [
+    74.4,
+    3.5
+   ],
+   "auc": [
+    67.0,
+    7.3
+   ],
+   "delta": [
+    0.122,
+    0.07,
+    0.174
+   ],
+   "p": "<0.001",
+   "kind": "tabular"
+  },
+  {
+   "cohort": "OASIS-1",
+   "group": "Tabular",
+   "name": "RF (demographics)",
+   "accuracy": [
+    54.4,
+    6.5
+   ],
+   "precision": [
+    40.2,
+    8.0
+   ],
+   "recall": [
+    40.6,
+    7.5
+   ],
+   "f1": [
+    40.0,
+    7.7
+   ],
+   "specificity": [
+    73.2,
+    4.1
+   ],
+   "auc": [
+    62.6,
+    5.5
+   ],
+   "delta": [
+    0.154,
+    0.087,
+    0.223
+   ],
+   "p": "<0.001",
+   "kind": "tabular"
+  },
+  {
+   "cohort": "OASIS-1",
+   "group": "Tabular",
+   "name": "LR (ROI features)",
+   "accuracy": [
+    60.9,
+    5.2
+   ],
+   "precision": [
+    48.9,
+    7.6
+   ],
+   "recall": [
+    49.1,
+    7.2
+   ],
+   "f1": [
+    48.3,
+    7.1
+   ],
+   "specificity": [
+    78.2,
+    3.3
+   ],
+   "auc": [
+    73.8,
+    4.9
+   ],
+   "delta": [
+    0.03,
+    -0.01,
+    0.068
+   ],
+   "p": "0.135",
+   "kind": "tabular"
+  },
+  {
+   "cohort": "OASIS-1",
+   "group": "Tabular",
+   "name": "RF (ROI features)",
+   "accuracy": [
+    61.6,
+    7.0
+   ],
+   "precision": [
+    55.4,
+    13.1
+   ],
+   "recall": [
+    48.5,
+    7.8
+   ],
+   "f1": [
+    49.2,
+    8.9
+   ],
+   "specificity": [
+    76.3,
+    3.9
+   ],
+   "auc": [
+    79.2,
+    6.1
+   ],
+   "delta": [
+    -0.009,
+    -0.034,
+    0.02
+   ],
+   "p": "0.510",
+   "kind": "tabular"
+  },
+  {
+   "cohort": "OASIS-1",
+   "group": "Tabular",
+   "name": "LR (ROI features + demographics)",
+   "accuracy": [
+    62.8,
+    5.6
+   ],
+   "precision": [
+    52.3,
+    8.6
+   ],
+   "recall": [
+    51.2,
+    6.9
+   ],
+   "f1": [
+    50.6,
+    6.9
+   ],
+   "specificity": [
+    79.2,
+    3.3
+   ],
+   "auc": [
+    75.4,
+    4.8
+   ],
+   "delta": [
+    0.011,
+    -0.027,
+    0.048
+   ],
+   "p": "0.558",
+   "kind": "tabular"
+  },
+  {
+   "cohort": "OASIS-1",
+   "group": "Tabular",
+   "name": "RF (ROI features + demographics)",
+   "accuracy": [
+    63.1,
+    6.1
+   ],
+   "precision": [
+    57.5,
+    12.7
+   ],
+   "recall": [
+    49.8,
+    6.7
+   ],
+   "f1": [
+    50.7,
+    7.9
+   ],
+   "specificity": [
+    77.2,
+    3.1
+   ],
+   "auc": [
+    79.8,
+    5.9
+   ],
+   "delta": [
+    -0.015,
+    -0.041,
+    0.013
+   ],
+   "p": "0.257",
+   "kind": "tabular"
+  },
+  {
+   "cohort": "ADNI-1",
+   "group": "Proposed",
+   "name": "HBM-Net (ours)",
+   "accuracy": [
+    51.2,
+    3.1
+   ],
+   "precision": [
+    49.8,
+    3.4
+   ],
+   "recall": [
+    50.0,
+    4.0
+   ],
+   "f1": [
+    49.4,
+    3.5
+   ],
+   "specificity": [
+    73.7,
+    2.0
+   ],
+   "auc": [
+    69.8,
+    2.5
+   ],
+   "delta": null,
+   "p": null,
+   "kind": "ours"
+  },
+  {
+   "cohort": "ADNI-1",
+   "group": "Multimodal",
+   "name": "CLIP-Fusion",
+   "accuracy": [
+    52.3,
+    4.7
+   ],
+   "precision": [
+    51.5,
+    4.8
+   ],
+   "recall": [
+    51.3,
+    4.9
+   ],
+   "f1": [
+    50.6,
+    4.8
+   ],
+   "specificity": [
+    74.2,
+    2.6
+   ],
+   "auc": [
+    70.7,
+    3.1
+   ],
+   "delta": [
+    -0.0,
+    -0.029,
+    0.029
+   ],
+   "p": "0.974",
+   "kind": "deep"
+  },
+  {
+   "cohort": "ADNI-1",
+   "group": "Multimodal",
+   "name": "BLIP-Fusion",
+   "accuracy": [
+    51.2,
+    5.3
+   ],
+   "precision": [
+    50.5,
+    5.3
+   ],
+   "recall": [
+    51.5,
+    5.4
+   ],
+   "f1": [
+    49.8,
+    5.2
+   ],
+   "specificity": [
+    74.3,
+    3.0
+   ],
+   "auc": [
+    70.7,
+    4.0
+   ],
+   "delta": [
+    -0.001,
+    -0.029,
+    0.028
+   ],
+   "p": "0.947",
+   "kind": "deep"
+  },
+  {
+   "cohort": "ADNI-1",
+   "group": "Multimodal",
+   "name": "Flamingo-Style",
+   "accuracy": [
+    51.1,
+    5.0
+   ],
+   "precision": [
+    50.3,
+    5.0
+   ],
+   "recall": [
+    50.7,
+    5.1
+   ],
+   "f1": [
+    49.1,
+    4.8
+   ],
+   "specificity": [
+    73.7,
+    2.6
+   ],
+   "auc": [
+    69.3,
+    3.6
+   ],
+   "delta": [
+    0.012,
+    -0.018,
+    0.043
+   ],
+   "p": "0.421",
+   "kind": "deep"
+  },
+  {
+   "cohort": "ADNI-1",
+   "group": "CNN",
+   "name": "EfficientNetV2-S",
+   "accuracy": [
+    48.6,
+    4.6
+   ],
+   "precision": [
+    47.9,
+    5.2
+   ],
+   "recall": [
+    46.6,
+    4.6
+   ],
+   "f1": [
+    45.4,
+    5.0
+   ],
+   "specificity": [
+    72.0,
+    2.3
+   ],
+   "auc": [
+    66.1,
+    3.8
+   ],
+   "delta": [
+    0.046,
+    0.016,
+    0.077
+   ],
+   "p": "0.002",
+   "kind": "deep"
+  },
+  {
+   "cohort": "ADNI-1",
+   "group": "CNN",
+   "name": "ConvNeXt-Tiny",
+   "accuracy": [
+    50.4,
+    3.3
+   ],
+   "precision": [
+    49.9,
+    3.6
+   ],
+   "recall": [
+    48.5,
+    3.7
+   ],
+   "f1": [
+    48.3,
+    3.8
+   ],
+   "specificity": [
+    72.7,
+    1.7
+   ],
+   "auc": [
+    67.4,
+    3.1
+   ],
+   "delta": [
+    0.029,
+    -0.002,
+    0.059
+   ],
+   "p": "0.070",
+   "kind": "deep"
+  },
+  {
+   "cohort": "ADNI-1",
+   "group": "Transformer",
+   "name": "MaxViT-Tiny",
+   "accuracy": [
+    50.6,
+    3.5
+   ],
+   "precision": [
+    50.6,
+    3.7
+   ],
+   "recall": [
+    48.8,
+    4.8
+   ],
+   "f1": [
+    48.3,
+    4.4
+   ],
+   "specificity": [
+    72.9,
+    2.4
+   ],
+   "auc": [
+    67.9,
+    3.3
+   ],
+   "delta": [
+    0.024,
+    -0.006,
+    0.053
+   ],
+   "p": "0.117",
+   "kind": "deep"
+  },
+  {
+   "cohort": "ADNI-1",
+   "group": "Transformer",
+   "name": "Swin-Base",
+   "accuracy": [
+    38.6,
+    13.6
+   ],
+   "precision": [
+    33.0,
+    19.5
+   ],
+   "recall": [
+    43.4,
+    8.8
+   ],
+   "f1": [
+    34.5,
+    17.7
+   ],
+   "specificity": [
+    70.4,
+    3.4
+   ],
+   "auc": [
+    60.5,
+    9.6
+   ],
+   "delta": [
+    0.044,
+    0.011,
+    0.077
+   ],
+   "p": "0.008",
+   "kind": "deep"
+  },
+  {
+   "cohort": "ADNI-1",
+   "group": "Transformer",
+   "name": "DeiT3-Base",
+   "accuracy": [
+    49.6,
+    7.4
+   ],
+   "precision": [
+    49.8,
+    7.1
+   ],
+   "recall": [
+    50.1,
+    5.6
+   ],
+   "f1": [
+    48.0,
+    8.0
+   ],
+   "specificity": [
+    73.4,
+    2.7
+   ],
+   "auc": [
+    68.1,
+    4.1
+   ],
+   "delta": [
+    0.022,
+    -0.01,
+    0.053
+   ],
+   "p": "0.191",
+   "kind": "deep"
+  },
+  {
+   "cohort": "ADNI-1",
+   "group": "Transformer",
+   "name": "ViT-Base",
+   "accuracy": [
+    49.8,
+    3.6
+   ],
+   "precision": [
+    49.2,
+    3.6
+   ],
+   "recall": [
+    50.2,
+    4.7
+   ],
+   "f1": [
+    48.4,
+    4.0
+   ],
+   "specificity": [
+    73.5,
+    2.1
+   ],
+   "auc": [
+    67.3,
+    3.8
+   ],
+   "delta": [
+    0.029,
+    -0.001,
+    0.06
+   ],
+   "p": "0.058",
+   "kind": "deep"
+  },
+  {
+   "cohort": "ADNI-1",
+   "group": "Transformer",
+   "name": "TransUNet-Style",
+   "accuracy": [
+    36.0,
+    7.1
+   ],
+   "precision": [
+    28.2,
+    10.0
+   ],
+   "recall": [
+    42.6,
+    6.2
+   ],
+   "f1": [
+    29.7,
+    6.0
+   ],
+   "specificity": [
+    69.9,
+    2.1
+   ],
+   "auc": [
+    61.4,
+    4.1
+   ],
+   "delta": [
+    0.097,
+    0.062,
+    0.133
+   ],
+   "p": "<0.001",
+   "kind": "deep"
+  },
+  {
+   "cohort": "ADNI-1",
+   "group": "Transformer",
+   "name": "ViT-Attn",
+   "accuracy": [
+    49.5,
+    4.7
+   ],
+   "precision": [
+    48.9,
+    4.8
+   ],
+   "recall": [
+    49.5,
+    4.4
+   ],
+   "f1": [
+    47.9,
+    4.5
+   ],
+   "specificity": [
+    73.2,
+    2.2
+   ],
+   "auc": [
+    68.2,
+    3.1
+   ],
+   "delta": [
+    0.023,
+    -0.006,
+    0.053
+   ],
+   "p": "0.149",
+   "kind": "deep"
+  },
+  {
+   "cohort": "ADNI-1",
+   "group": "Tabular",
+   "name": "LR (demographics)",
+   "accuracy": [
+    44.1,
+    4.3
+   ],
+   "precision": [
+    46.1,
+    4.0
+   ],
+   "recall": [
+    47.8,
+    3.4
+   ],
+   "f1": [
+    42.8,
+    4.6
+   ],
+   "specificity": [
+    73.0,
+    1.8
+   ],
+   "auc": [
+    62.8,
+    3.2
+   ],
+   "delta": [
+    0.1,
+    0.063,
+    0.136
+   ],
+   "p": "<0.001",
+   "kind": "tabular"
+  },
+  {
+   "cohort": "ADNI-1",
+   "group": "Tabular",
+   "name": "RF (demographics)",
+   "accuracy": [
+    41.2,
+    3.1
+   ],
+   "precision": [
+    36.9,
+    3.0
+   ],
+   "recall": [
+    36.9,
+    3.0
+   ],
+   "f1": [
+    36.8,
+    3.0
+   ],
+   "specificity": [
+    68.8,
+    1.8
+   ],
+   "auc": [
+    58.5,
+    3.6
+   ],
+   "delta": [
+    0.136,
+    0.097,
+    0.177
+   ],
+   "p": "<0.001",
+   "kind": "tabular"
+  },
+  {
+   "cohort": "ADNI-1",
+   "group": "Tabular",
+   "name": "LR (ROI features)",
+   "accuracy": [
+    45.0,
+    2.9
+   ],
+   "precision": [
+    43.6,
+    3.1
+   ],
+   "recall": [
+    44.6,
+    3.9
+   ],
+   "f1": [
+    43.8,
+    3.2
+   ],
+   "specificity": [
+    70.7,
+    1.7
+   ],
+   "auc": [
+    62.1,
+    3.7
+   ],
+   "delta": [
+    0.086,
+    0.056,
+    0.115
+   ],
+   "p": "<0.001",
+   "kind": "tabular"
+  },
+  {
+   "cohort": "ADNI-1",
+   "group": "Tabular",
+   "name": "RF (ROI features)",
+   "accuracy": [
+    55.3,
+    3.9
+   ],
+   "precision": [
+    55.9,
+    12.8
+   ],
+   "recall": [
+    44.2,
+    4.1
+   ],
+   "f1": [
+    42.5,
+    5.4
+   ],
+   "specificity": [
+    72.3,
+    2.3
+   ],
+   "auc": [
+    72.1,
+    2.2
+   ],
+   "delta": [
+    -0.008,
+    -0.03,
+    0.013
+   ],
+   "p": "0.447",
+   "kind": "tabular"
+  },
+  {
+   "cohort": "ADNI-1",
+   "group": "Tabular",
+   "name": "LR (ROI features + demographics)",
+   "accuracy": [
+    48.5,
+    3.0
+   ],
+   "precision": [
+    46.9,
+    3.1
+   ],
+   "recall": [
+    47.8,
+    3.5
+   ],
+   "f1": [
+    47.1,
+    3.2
+   ],
+   "specificity": [
+    72.5,
+    1.6
+   ],
+   "auc": [
+    65.4,
+    3.2
+   ],
+   "delta": [
+    0.052,
+    0.025,
+    0.081
+   ],
+   "p": "0.001",
+   "kind": "tabular"
+  },
+  {
+   "cohort": "ADNI-1",
+   "group": "Tabular",
+   "name": "RF (ROI features + demographics)",
+   "accuracy": [
+    55.9,
+    3.3
+   ],
+   "precision": [
+    56.0,
+    12.4
+   ],
+   "recall": [
+    44.7,
+    3.5
+   ],
+   "f1": [
+    42.8,
+    4.6
+   ],
+   "specificity": [
+    72.6,
+    2.0
+   ],
+   "auc": [
+    73.1,
+    2.5
+   ],
+   "delta": [
+    -0.018,
+    -0.039,
+    0.002
+   ],
+   "p": "0.084",
+   "kind": "tabular"
+  }
+ ],
+ "secondary": [
+  {
+   "cohort": "OASIS-1",
+   "group": "Proposed",
+   "name": "HBM-Net + MMSE",
+   "accuracy": [
+    66.0,
+    7.4
+   ],
+   "precision": [
+    59.6,
+    8.6
+   ],
+   "recall": [
+    59.7,
+    8.6
+   ],
+   "f1": [
+    58.6,
+    8.8
+   ],
+   "specificity": [
+    81.6,
+    4.3
+   ],
+   "auc": [
+    81.7,
+    5.9
+   ],
+   "delta": null,
+   "p": null,
+   "kind": "ours"
+  },
+  {
+   "cohort": "OASIS-1",
+   "group": "Multimodal",
+   "name": "CLIP-Fusion + MMSE",
+   "accuracy": [
+    66.1,
+    5.8
+   ],
+   "precision": [
+    59.1,
+    10.5
+   ],
+   "recall": [
+    56.8,
+    7.8
+   ],
+   "f1": [
+    55.3,
+    7.6
+   ],
+   "specificity": [
+    81.7,
+    3.7
+   ],
+   "auc": [
+    82.2,
+    4.8
+   ],
+   "delta": [
+    0.005,
+    -0.031,
+    0.04
+   ],
+   "p": "0.786",
+   "kind": "deep"
+  },
+  {
+   "cohort": "OASIS-1",
+   "group": "Multimodal",
+   "name": "BLIP-Fusion + MMSE",
+   "accuracy": [
+    65.7,
+    7.9
+   ],
+   "precision": [
+    58.6,
+    8.5
+   ],
+   "recall": [
+    58.1,
+    8.5
+   ],
+   "f1": [
+    56.8,
+    8.4
+   ],
+   "specificity": [
+    81.0,
+    4.5
+   ],
+   "auc": [
+    80.5,
+    4.8
+   ],
+   "delta": [
+    0.017,
+    -0.021,
+    0.056
+   ],
+   "p": "0.359",
+   "kind": "deep"
+  },
+  {
+   "cohort": "OASIS-1",
+   "group": "Multimodal",
+   "name": "Flamingo-Style + MMSE",
+   "accuracy": [
+    65.5,
+    6.9
+   ],
+   "precision": [
+    60.0,
+    9.3
+   ],
+   "recall": [
+    55.8,
+    6.1
+   ],
+   "f1": [
+    55.2,
+    6.5
+   ],
+   "specificity": [
+    80.3,
+    4.1
+   ],
+   "auc": [
+    80.6,
+    5.6
+   ],
+   "delta": [
+    0.014,
+    -0.021,
+    0.049
+   ],
+   "p": "0.418",
+   "kind": "deep"
+  },
+  {
+   "cohort": "OASIS-1",
+   "group": "Tabular",
+   "name": "LR (MMSE only)",
+   "accuracy": [
+    73.7,
+    4.9
+   ],
+   "precision": [
+    68.4,
+    8.1
+   ],
+   "recall": [
+    69.7,
+    6.6
+   ],
+   "f1": [
+    66.6,
+    6.5
+   ],
+   "specificity": [
+    84.7,
+    3.0
+   ],
+   "auc": [
+    84.2,
+    4.7
+   ],
+   "delta": [
+    0.014,
+    -0.038,
+    0.066
+   ],
+   "p": "0.581",
+   "kind": "tabular"
+  },
+  {
+   "cohort": "OASIS-1",
+   "group": "Tabular",
+   "name": "RF (MMSE only)",
+   "accuracy": [
+    70.6,
+    5.8
+   ],
+   "precision": [
+    66.9,
+    8.0
+   ],
+   "recall": [
+    66.4,
+    7.0
+   ],
+   "f1": [
+    65.1,
+    6.2
+   ],
+   "specificity": [
+    83.6,
+    3.0
+   ],
+   "auc": [
+    81.9,
+    5.6
+   ],
+   "delta": [
+    0.04,
+    -0.017,
+    0.097
+   ],
+   "p": "0.169",
+   "kind": "tabular"
+  },
+  {
+   "cohort": "OASIS-1",
+   "group": "Tabular",
+   "name": "LR (demographics + MMSE)",
+   "accuracy": [
+    71.1,
+    7.0
+   ],
+   "precision": [
+    64.8,
+    7.9
+   ],
+   "recall": [
+    67.2,
+    8.7
+   ],
+   "f1": [
+    64.6,
+    8.0
+   ],
+   "specificity": [
+    84.2,
+    4.1
+   ],
+   "auc": [
+    84.3,
+    4.9
+   ],
+   "delta": [
+    -0.001,
+    -0.042,
+    0.041
+   ],
+   "p": "0.958",
+   "kind": "tabular"
+  },
+  {
+   "cohort": "OASIS-1",
+   "group": "Tabular",
+   "name": "RF (demographics + MMSE)",
+   "accuracy": [
+    74.0,
+    5.7
+   ],
+   "precision": [
+    67.1,
+    7.9
+   ],
+   "recall": [
+    64.0,
+    7.6
+   ],
+   "f1": [
+    64.1,
+    7.4
+   ],
+   "specificity": [
+    85.4,
+    3.6
+   ],
+   "auc": [
+    84.8,
+    4.7
+   ],
+   "delta": [
+    -0.013,
+    -0.06,
+    0.033
+   ],
+   "p": "0.562",
+   "kind": "tabular"
+  },
+  {
+   "cohort": "OASIS-1",
+   "group": "Tabular",
+   "name": "LR (ROI + demographics + MMSE)",
+   "accuracy": [
+    66.0,
+    5.1
+   ],
+   "precision": [
+    56.4,
+    7.6
+   ],
+   "recall": [
+    55.0,
+    7.2
+   ],
+   "f1": [
+    54.7,
+    6.9
+   ],
+   "specificity": [
+    81.1,
+    3.4
+   ],
+   "auc": [
+    79.7,
+    4.2
+   ],
+   "delta": [
+    0.028,
+    -0.008,
+    0.062
+   ],
+   "p": "0.126",
+   "kind": "tabular"
+  },
+  {
+   "cohort": "OASIS-1",
+   "group": "Tabular",
+   "name": "RF (ROI + demographics + MMSE)",
+   "accuracy": [
+    65.9,
+    6.9
+   ],
+   "precision": [
+    59.2,
+    11.7
+   ],
+   "recall": [
+    52.5,
+    7.1
+   ],
+   "f1": [
+    53.2,
+    8.1
+   ],
+   "specificity": [
+    79.5,
+    3.9
+   ],
+   "auc": [
+    82.1,
+    5.6
+   ],
+   "delta": [
+    0.016,
+    -0.007,
+    0.041
+   ],
+   "p": "0.172",
+   "kind": "tabular"
+  },
+  {
+   "cohort": "ADNI-1",
+   "group": "Proposed",
+   "name": "HBM-Net + MMSE",
+   "accuracy": [
+    64.1,
+    3.6
+   ],
+   "precision": [
+    64.6,
+    3.5
+   ],
+   "recall": [
+    63.8,
+    3.7
+   ],
+   "f1": [
+    63.9,
+    3.4
+   ],
+   "specificity": [
+    80.1,
+    2.2
+   ],
+   "auc": [
+    81.8,
+    2.0
+   ],
+   "delta": null,
+   "p": null,
+   "kind": "ours"
+  },
+  {
+   "cohort": "ADNI-1",
+   "group": "Multimodal",
+   "name": "CLIP-Fusion + MMSE",
+   "accuracy": [
+    69.5,
+    5.5
+   ],
+   "precision": [
+    69.3,
+    5.3
+   ],
+   "recall": [
+    72.6,
+    4.9
+   ],
+   "f1": [
+    70.0,
+    5.1
+   ],
+   "specificity": [
+    84.1,
+    2.8
+   ],
+   "auc": [
+    86.7,
+    3.0
+   ],
+   "delta": [
+    -0.038,
+    -0.06,
+    -0.016
+   ],
+   "p": "0.001",
+   "kind": "deep"
+  },
+  {
+   "cohort": "ADNI-1",
+   "group": "Multimodal",
+   "name": "BLIP-Fusion + MMSE",
+   "accuracy": [
+    67.3,
+    5.4
+   ],
+   "precision": [
+    67.3,
+    5.1
+   ],
+   "recall": [
+    71.3,
+    4.4
+   ],
+   "f1": [
+    67.8,
+    5.2
+   ],
+   "specificity": [
+    83.2,
+    2.5
+   ],
+   "auc": [
+    86.0,
+    3.3
+   ],
+   "delta": [
+    -0.033,
+    -0.056,
+    -0.01
+   ],
+   "p": "0.001",
+   "kind": "deep"
+  },
+  {
+   "cohort": "ADNI-1",
+   "group": "Multimodal",
+   "name": "Flamingo-Style + MMSE",
+   "accuracy": [
+    68.4,
+    3.8
+   ],
+   "precision": [
+    68.8,
+    4.2
+   ],
+   "recall": [
+    71.5,
+    2.9
+   ],
+   "f1": [
+    68.8,
+    3.5
+   ],
+   "specificity": [
+    83.4,
+    1.6
+   ],
+   "auc": [
+    85.5,
+    2.3
+   ],
+   "delta": [
+    -0.032,
+    -0.053,
+    -0.01
+   ],
+   "p": "0.003",
+   "kind": "deep"
+  },
+  {
+   "cohort": "ADNI-1",
+   "group": "Tabular",
+   "name": "LR (MMSE only)",
+   "accuracy": [
+    65.4,
+    4.7
+   ],
+   "precision": [
+    65.1,
+    4.5
+   ],
+   "recall": [
+    70.0,
+    4.3
+   ],
+   "f1": [
+    66.2,
+    4.5
+   ],
+   "specificity": [
+    82.3,
+    2.5
+   ],
+   "auc": [
+    86.2,
+    2.4
+   ],
+   "delta": [
+    -0.021,
+    -0.047,
+    0.005
+   ],
+   "p": "0.110",
+   "kind": "tabular"
+  },
+  {
+   "cohort": "ADNI-1",
+   "group": "Tabular",
+   "name": "RF (MMSE only)",
+   "accuracy": [
+    59.1,
+    1.8
+   ],
+   "precision": [
+    62.6,
+    4.1
+   ],
+   "recall": [
+    68.7,
+    2.5
+   ],
+   "f1": [
+    58.8,
+    2.1
+   ],
+   "specificity": [
+    80.5,
+    1.1
+   ],
+   "auc": [
+    86.1,
+    2.5
+   ],
+   "delta": [
+    -0.018,
+    -0.043,
+    0.009
+   ],
+   "p": "0.174",
+   "kind": "tabular"
+  },
+  {
+   "cohort": "ADNI-1",
+   "group": "Tabular",
+   "name": "LR (demographics + MMSE)",
+   "accuracy": [
+    66.6,
+    4.7
+   ],
+   "precision": [
+    66.4,
+    4.1
+   ],
+   "recall": [
+    70.8,
+    3.9
+   ],
+   "f1": [
+    67.2,
+    4.3
+   ],
+   "specificity": [
+    82.9,
+    2.4
+   ],
+   "auc": [
+    87.5,
+    2.3
+   ],
+   "delta": [
+    -0.042,
+    -0.064,
+    -0.019
+   ],
+   "p": "<0.001",
+   "kind": "tabular"
+  },
+  {
+   "cohort": "ADNI-1",
+   "group": "Tabular",
+   "name": "RF (demographics + MMSE)",
+   "accuracy": [
+    61.3,
+    3.7
+   ],
+   "precision": [
+    61.7,
+    3.7
+   ],
+   "recall": [
+    60.5,
+    3.4
+   ],
+   "f1": [
+    60.9,
+    3.4
+   ],
+   "specificity": [
+    78.3,
+    2.0
+   ],
+   "auc": [
+    82.6,
+    1.9
+   ],
+   "delta": [
+    0.001,
+    -0.025,
+    0.029
+   ],
+   "p": "0.930",
+   "kind": "tabular"
+  },
+  {
+   "cohort": "ADNI-1",
+   "group": "Tabular",
+   "name": "LR (ROI + demographics + MMSE)",
+   "accuracy": [
+    59.5,
+    3.3
+   ],
+   "precision": [
+    59.8,
+    3.8
+   ],
+   "recall": [
+    60.2,
+    3.3
+   ],
+   "f1": [
+    59.8,
+    3.4
+   ],
+   "specificity": [
+    77.9,
+    1.7
+   ],
+   "auc": [
+    76.8,
+    2.5
+   ],
+   "delta": [
+    0.054,
+    0.031,
+    0.078
+   ],
+   "p": "<0.001",
+   "kind": "tabular"
+  },
+  {
+   "cohort": "ADNI-1",
+   "group": "Tabular",
+   "name": "RF (ROI + demographics + MMSE)",
+   "accuracy": [
+    60.7,
+    3.1
+   ],
+   "precision": [
+    70.4,
+    6.0
+   ],
+   "recall": [
+    51.0,
+    3.9
+   ],
+   "f1": [
+    51.6,
+    4.9
+   ],
+   "specificity": [
+    75.6,
+    2.0
+   ],
+   "auc": [
+    82.7,
+    2.0
+   ],
+   "delta": [
+    -0.001,
+    -0.017,
+    0.016
+   ],
+   "p": "0.928",
+   "kind": "tabular"
+  }
+ ],
+ "ablation": [
+  {
+   "cohort": "OASIS-1",
+   "group": "Full model",
+   "name": "HBM-Net (full)",
+   "accuracy": [
+    60.4,
+    5.7
+   ],
+   "precision": [
+    52.3,
+    8.3
+   ],
+   "recall": [
+    51.8,
+    7.1
+   ],
+   "f1": [
+    50.8,
+    7.2
+   ],
+   "specificity": [
+    78.6,
+    2.9
+   ],
+   "auc": [
+    76.0,
+    5.4
+   ],
+   "delta": null,
+   "p": null
+  },
+  {
+   "cohort": "OASIS-1",
+   "group": "Component removed",
+   "name": "w/o ROI branch (CNN + clinical)",
+   "accuracy": [
+    54.1,
+    8.2
+   ],
+   "precision": [
+    47.7,
+    9.3
+   ],
+   "recall": [
+    47.8,
+    9.5
+   ],
+   "f1": [
+    45.9,
+    8.9
+   ],
+   "specificity": [
+    75.4,
+    4.1
+   ],
+   "auc": [
+    70.2,
+    7.0
+   ],
+   "delta": [
+    0.059,
+    0.018,
+    0.099
+   ],
+   "p": "0.002"
+  },
+  {
+   "cohort": "OASIS-1",
+   "group": "Component removed",
+   "name": "w/o CNN path (ROI + clinical)",
+   "accuracy": [
+    57.8,
+    7.5
+   ],
+   "precision": [
+    50.8,
+    8.1
+   ],
+   "recall": [
+    50.9,
+    7.6
+   ],
+   "f1": [
+    49.4,
+    7.5
+   ],
+   "specificity": [
+    77.9,
+    4.1
+   ],
+   "auc": [
+    74.3,
+    8.1
+   ],
+   "delta": [
+    0.005,
+    -0.013,
+    0.023
+   ],
+   "p": "0.569"
+  },
+  {
+   "cohort": "OASIS-1",
+   "group": "Component removed",
+   "name": "w/o clinical head (imaging only)",
+   "accuracy": [
+    61.3,
+    5.9
+   ],
+   "precision": [
+    53.1,
+    7.4
+   ],
+   "recall": [
+    53.9,
+    7.8
+   ],
+   "f1": [
+    52.5,
+    7.4
+   ],
+   "specificity": [
+    79.4,
+    3.1
+   ],
+   "auc": [
+    76.9,
+    5.4
+   ],
+   "delta": [
+    -0.008,
+    -0.023,
+    0.007
+   ],
+   "p": "0.298"
+  },
+  {
+   "cohort": "OASIS-1",
+   "group": "Component removed",
+   "name": "w/o stage-wise encoders",
+   "accuracy": [
+    59.5,
+    7.4
+   ],
+   "precision": [
+    51.3,
+    8.2
+   ],
+   "recall": [
+    52.1,
+    8.3
+   ],
+   "f1": [
+    50.5,
+    7.8
+   ],
+   "specificity": [
+    78.4,
+    3.9
+   ],
+   "auc": [
+    75.0,
+    5.9
+   ],
+   "delta": [
+    0.01,
+    -0.01,
+    0.031
+   ],
+   "p": "0.356"
+  },
+  {
+   "cohort": "OASIS-1",
+   "group": "Component removed",
+   "name": "w/o hierarchical inference",
+   "accuracy": [
+    59.5,
+    6.6
+   ],
+   "precision": [
+    50.3,
+    7.5
+   ],
+   "recall": [
+    50.9,
+    7.5
+   ],
+   "f1": [
+    49.0,
+    7.2
+   ],
+   "specificity": [
+    78.4,
+    3.5
+   ],
+   "auc": [
+    75.7,
+    5.1
+   ],
+   "delta": [
+    0.002,
+    -0.014,
+    0.017
+   ],
+   "p": "0.773"
+  },
+  {
+   "cohort": "OASIS-1",
+   "group": "Stage subsets",
+   "name": "stage I\u2013II only",
+   "accuracy": [
+    56.6,
+    7.4
+   ],
+   "precision": [
+    48.0,
+    7.6
+   ],
+   "recall": [
+    48.9,
+    8.0
+   ],
+   "f1": [
+    47.0,
+    7.6
+   ],
+   "specificity": [
+    77.8,
+    4.1
+   ],
+   "auc": [
+    75.3,
+    6.2
+   ],
+   "delta": [
+    0.017,
+    -0.017,
+    0.051
+   ],
+   "p": "0.359"
+  },
+  {
+   "cohort": "OASIS-1",
+   "group": "Stage subsets",
+   "name": "stage III\u2013IV only",
+   "accuracy": [
+    61.3,
+    7.2
+   ],
+   "precision": [
+    53.2,
+    8.2
+   ],
+   "recall": [
+    53.3,
+    7.3
+   ],
+   "f1": [
+    51.9,
+    7.4
+   ],
+   "specificity": [
+    78.8,
+    3.8
+   ],
+   "auc": [
+    76.3,
+    6.4
+   ],
+   "delta": [
+    -0.002,
+    -0.026,
+    0.022
+   ],
+   "p": "0.876"
+  },
+  {
+   "cohort": "OASIS-1",
+   "group": "Stage subsets",
+   "name": "stage V\u2013VI only",
+   "accuracy": [
+    55.1,
+    6.6
+   ],
+   "precision": [
+    47.0,
+    8.8
+   ],
+   "recall": [
+    46.7,
+    8.2
+   ],
+   "f1": [
+    45.2,
+    7.9
+   ],
+   "specificity": [
+    75.8,
+    3.6
+   ],
+   "auc": [
+    71.9,
+    5.6
+   ],
+   "delta": [
+    0.05,
+    0.023,
+    0.077
+   ],
+   "p": "<0.001"
+  },
+  {
+   "cohort": "OASIS-1",
+   "group": "Stage subsets",
+   "name": "stages I\u2013IV",
+   "accuracy": [
+    61.9,
+    7.5
+   ],
+   "precision": [
+    54.5,
+    9.1
+   ],
+   "recall": [
+    55.4,
+    8.9
+   ],
+   "f1": [
+    53.7,
+    8.6
+   ],
+   "specificity": [
+    79.6,
+    3.8
+   ],
+   "auc": [
+    77.8,
+    6.1
+   ],
+   "delta": [
+    -0.02,
+    -0.045,
+    0.007
+   ],
+   "p": "0.140"
+  },
+  {
+   "cohort": "OASIS-1",
+   "group": "Stage subsets",
+   "name": "stages III\u2013VI",
+   "accuracy": [
+    60.1,
+    7.0
+   ],
+   "precision": [
+    52.4,
+    8.3
+   ],
+   "recall": [
+    52.5,
+    7.8
+   ],
+   "f1": [
+    51.0,
+    7.3
+   ],
+   "specificity": [
+    78.7,
+    3.8
+   ],
+   "auc": [
+    75.3,
+    6.7
+   ],
+   "delta": [
+    0.006,
+    -0.011,
+    0.024
+   ],
+   "p": "0.525"
+  },
+  {
+   "cohort": "ADNI-1",
+   "group": "Full model",
+   "name": "HBM-Net (full)",
+   "accuracy": [
+    51.2,
+    3.1
+   ],
+   "precision": [
+    49.8,
+    3.4
+   ],
+   "recall": [
+    50.0,
+    4.0
+   ],
+   "f1": [
+    49.4,
+    3.5
+   ],
+   "specificity": [
+    73.7,
+    2.0
+   ],
+   "auc": [
+    69.8,
+    2.5
+   ],
+   "delta": null,
+   "p": null
+  },
+  {
+   "cohort": "ADNI-1",
+   "group": "Component removed",
+   "name": "w/o ROI branch (CNN + clinical)",
+   "accuracy": [
+    50.2,
+    4.2
+   ],
+   "precision": [
+    49.4,
+    4.5
+   ],
+   "recall": [
+    48.1,
+    4.8
+   ],
+   "f1": [
+    47.3,
+    4.8
+   ],
+   "specificity": [
+    73.2,
+    2.4
+   ],
+   "auc": [
+    67.7,
+    3.6
+   ],
+   "delta": [
+    0.025,
+    -0.0,
+    0.052
+   ],
+   "p": "0.053"
+  },
+  {
+   "cohort": "ADNI-1",
+   "group": "Component removed",
+   "name": "w/o CNN path (ROI + clinical)",
+   "accuracy": [
+    52.3,
+    4.1
+   ],
+   "precision": [
+    51.1,
+    4.3
+   ],
+   "recall": [
+    51.0,
+    4.6
+   ],
+   "f1": [
+    50.5,
+    4.3
+   ],
+   "specificity": [
+    74.2,
+    2.3
+   ],
+   "auc": [
+    70.6,
+    2.9
+   ],
+   "delta": [
+    -0.004,
+    -0.02,
+    0.013
+   ],
+   "p": "0.655"
+  },
+  {
+   "cohort": "ADNI-1",
+   "group": "Component removed",
+   "name": "w/o clinical head (imaging only)",
+   "accuracy": [
+    49.9,
+    4.1
+   ],
+   "precision": [
+    48.7,
+    3.9
+   ],
+   "recall": [
+    49.2,
+    4.3
+   ],
+   "f1": [
+    48.3,
+    4.0
+   ],
+   "specificity": [
+    73.1,
+    2.3
+   ],
+   "auc": [
+    67.4,
+    2.6
+   ],
+   "delta": [
+    0.029,
+    0.013,
+    0.044
+   ],
+   "p": "<0.001"
+  },
+  {
+   "cohort": "ADNI-1",
+   "group": "Component removed",
+   "name": "w/o stage-wise encoders",
+   "accuracy": [
+    52.7,
+    3.8
+   ],
+   "precision": [
+    51.7,
+    3.7
+   ],
+   "recall": [
+    51.8,
+    4.2
+   ],
+   "f1": [
+    51.3,
+    4.0
+   ],
+   "specificity": [
+    74.4,
+    2.2
+   ],
+   "auc": [
+    70.5,
+    2.4
+   ],
+   "delta": [
+    -0.002,
+    -0.018,
+    0.014
+   ],
+   "p": "0.808"
+  },
+  {
+   "cohort": "ADNI-1",
+   "group": "Component removed",
+   "name": "w/o hierarchical inference",
+   "accuracy": [
+    52.7,
+    3.7
+   ],
+   "precision": [
+    51.2,
+    3.7
+   ],
+   "recall": [
+    51.2,
+    4.0
+   ],
+   "f1": [
+    50.8,
+    3.6
+   ],
+   "specificity": [
+    74.4,
+    2.1
+   ],
+   "auc": [
+    71.0,
+    2.1
+   ],
+   "delta": [
+    -0.009,
+    -0.023,
+    0.005
+   ],
+   "p": "0.228"
+  },
+  {
+   "cohort": "ADNI-1",
+   "group": "Stage subsets",
+   "name": "stage I\u2013II only",
+   "accuracy": [
+    51.7,
+    5.5
+   ],
+   "precision": [
+    51.5,
+    5.0
+   ],
+   "recall": [
+    52.3,
+    5.1
+   ],
+   "f1": [
+    50.8,
+    5.1
+   ],
+   "specificity": [
+    74.5,
+    2.7
+   ],
+   "auc": [
+    70.3,
+    3.1
+   ],
+   "delta": [
+    0.002,
+    -0.024,
+    0.03
+   ],
+   "p": "0.877"
+  },
+  {
+   "cohort": "ADNI-1",
+   "group": "Stage subsets",
+   "name": "stage III\u2013IV only",
+   "accuracy": [
+    52.4,
+    4.0
+   ],
+   "precision": [
+    51.8,
+    4.3
+   ],
+   "recall": [
+    51.2,
+    3.3
+   ],
+   "f1": [
+    50.6,
+    3.4
+   ],
+   "specificity": [
+    74.3,
+    1.8
+   ],
+   "auc": [
+    70.5,
+    1.8
+   ],
+   "delta": [
+    -0.005,
+    -0.024,
+    0.015
+   ],
+   "p": "0.666"
+  },
+  {
+   "cohort": "ADNI-1",
+   "group": "Stage subsets",
+   "name": "stage V\u2013VI only",
+   "accuracy": [
+    48.3,
+    4.1
+   ],
+   "precision": [
+    46.8,
+    4.4
+   ],
+   "recall": [
+    46.0,
+    4.2
+   ],
+   "f1": [
+    46.0,
+    4.2
+   ],
+   "specificity": [
+    71.8,
+    2.4
+   ],
+   "auc": [
+    65.8,
+    2.5
+   ],
+   "delta": [
+    0.042,
+    0.02,
+    0.064
+   ],
+   "p": "0.003"
+  },
+  {
+   "cohort": "ADNI-1",
+   "group": "Stage subsets",
+   "name": "stages I\u2013IV",
+   "accuracy": [
+    53.5,
+    4.7
+   ],
+   "precision": [
+    52.3,
+    4.8
+   ],
+   "recall": [
+    53.0,
+    5.5
+   ],
+   "f1": [
+    51.9,
+    5.0
+   ],
+   "specificity": [
+    75.1,
+    2.7
+   ],
+   "auc": [
+    71.8,
+    2.8
+   ],
+   "delta": [
+    -0.01,
+    -0.03,
+    0.009
+   ],
+   "p": "0.303"
+  },
+  {
+   "cohort": "ADNI-1",
+   "group": "Stage subsets",
+   "name": "stages III\u2013VI",
+   "accuracy": [
+    50.6,
+    3.9
+   ],
+   "precision": [
+    49.3,
+    3.7
+   ],
+   "recall": [
+    49.5,
+    4.5
+   ],
+   "f1": [
+    48.9,
+    4.0
+   ],
+   "specificity": [
+    73.2,
+    2.3
+   ],
+   "auc": [
+    69.3,
+    2.8
+   ],
+   "delta": [
+    0.009,
+    -0.007,
+    0.023
+   ],
+   "p": "0.254"
+  }
+ ]
+}

@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HBM-Net: explore the model and its evidence</title>
+<meta name="description" content="Interactive companion to HBM-Net: a 3D view of the Braak-inspired region groups, the fusion rule, subject leakage and the test-fold results.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"./vendor/three.module.min.js"}}</script>
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#brain">HBM-Net</a>
+  <nav aria-label="Sections">
+    <a href="#brain">Brain</a>
+    <a href="#fusion">Fusion</a>
+    <a href="#leakage">Leakage</a>
+    <a href="#results">Results</a>
+    <a href="#ablation">Ablation</a>
+    <a href="#reproduce">Reproduce</a>
+  </nav>
+  <button id="theme" type="button" aria-label="Switch between light and dark theme">Theme</button>
+</header>
+
+<main>
+<section id="brain" class="stage">
+  <div class="viewer">
+    <canvas id="gl" aria-label="Rotatable 3D brain coloured by Braak-inspired region group"></canvas>
+    <div id="tip" class="tip" hidden></div>
+    <p id="loading" class="loading">Loading the 3D model…</p>
+  </div>
+  <aside class="panel">
+    <h1>A Hierarchical Brain-Aware Multimodal Network for Alzheimer's disease diagnosis</h1>
+    <p class="lead">The model reads grey-matter and fluid fractions from atlas regions grouped by Braak stage. Choose which groups it is allowed to see.</p>
+    <div class="seg" role="group" aria-label="Region groups used by the model">
+      <button type="button" data-set="all" aria-pressed="true">All groups</button>
+      <button type="button" data-set="I-II" aria-pressed="false"><i style="--c:#cf3f4f"></i>I–II</button>
+      <button type="button" data-set="III-IV" aria-pressed="false"><i style="--c:#b8960f"></i>III–IV</button>
+      <button type="button" data-set="V-VI" aria-pressed="false"><i style="--c:#3b8fd1"></i>V–VI</button>
+      <button type="button" data-set="I-IV" aria-pressed="false"><i style="--c:#cf3f4f"></i><i style="--c:#b8960f"></i>I–IV</button>
+      <button type="button" data-set="III-VI" aria-pressed="false"><i style="--c:#b8960f"></i><i style="--c:#3b8fd1"></i>III–VI</button>
+    </div>
+    <div id="readout" class="readout" aria-live="polite"></div>
+    <div class="controls">
+      <label>Hemisphere
+        <select id="hemi"><option value="both">Both</option><option value="left">Left only</option><option value="right">Right only</option></select>
+      </label>
+      <label>Outer cortex opacity <input id="opacity" type="range" min="5" max="100" value="26"></label>
+      <div class="row">
+        <button type="button" id="spin" aria-pressed="true">Rotate</button>
+        <button type="button" id="zin" aria-label="Zoom in">Zoom in</button>
+        <button type="button" id="zout" aria-label="Zoom out">Zoom out</button>
+        <button type="button" id="reset">Reset view</button>
+      </div>
+    </div>
+    <details><summary>Regions shown</summary><div id="regions"></div></details>
+    <p class="fine">Drag to rotate. Point at the surface to read a region name. Template brain and atlas only; no participant data.</p>
+  </aside>
+</section>
+
+<section id="fusion">
+  <h2>Three experts, one sum</h2>
+  <p>Each expert scores the three classes on its own, and the scores are added before the softmax. A confident expert dominates the sum, while an undecided one adds almost nothing. The brain-aware branch gets its scores from a two-step hierarchy: it first asks whether cognition is impaired, then how severely.</p>
+  <p class="note">The inputs below are values you choose. They illustrate the equations of the paper and are not outputs of the trained model.</p>
+  <div class="experts">
+    <fieldset id="ex-cnn"><legend>Image path</legend>
+      <label>Leans towards <select data-k="cls"><option value="0">normal</option><option value="1" selected>mild stage</option><option value="2">dementia</option></select></label>
+      <label>Confidence <input data-k="conf" type="range" min="0" max="50" value="8"></label>
+      <div class="bars" data-bars="cnn"></div>
+    </fieldset>
+    <fieldset id="ex-roi"><legend>Brain-aware branch</legend>
+      <label>Screening: probability of impairment <input id="p1" type="range" min="1" max="99" value="75"><output id="p1v"></output></label>
+      <label>Grading: mild stage rather than dementia <input id="p2" type="range" min="1" max="99" value="40"><output id="p2v"></output></label>
+      <div class="bars" data-bars="roi"></div>
+      <p class="eq">P(normal) = 1 − p₁, P(mild) = p₁·p₂, P(dementia) = p₁·(1 − p₂)</p>
+    </fieldset>
+    <fieldset id="ex-clin"><legend>Clinical head</legend>
+      <label>Leans towards <select data-k="cls"><option value="0" selected>normal</option><option value="1">mild stage</option><option value="2">dementia</option></select></label>
+      <label>Confidence <input data-k="conf" type="range" min="0" max="50" value="5"></label>
+      <div class="bars" data-bars="clin"></div>
+    </fieldset>
+  </div>
+  <div class="fused"><h3>Fused prediction</h3><div class="bars big" data-bars="all"></div></div>
+</section>
+
+<section id="leakage">
+  <h2>What shared subjects do to accuracy</h2>
+  <p>Repeated scans of one person look alike. If they land on both sides of a split, a model can score well by recognising people. Split the toy cohort both ways and count how many test scans belong to someone the model has already seen.</p>
+  <div class="row">
+    <div class="seg" role="group" aria-label="How to split">
+      <button type="button" data-split="scan" aria-pressed="true">Split scans at random</button>
+      <button type="button" data-split="subject" aria-pressed="false">Keep each subject in one fold</button>
+    </div>
+    <button type="button" id="shuffle">Shuffle again</button>
+  </div>
+  <div class="split"><div><h3>Training scans</h3><div id="train" class="tiles"></div></div><div><h3>Test scans</h3><div id="test" class="tiles"></div></div></div>
+  <p id="splitmsg" class="msg" aria-live="polite"></p>
+  <div class="paper">
+    <p>In the paper's control experiment (multi-visit ADNI subset, 84 subjects, 305 scans) the same family of models reached <strong>about 85 %</strong> accuracy with scans split at random and the stopping epoch chosen on the test fold, and fell to <strong>about 44 %</strong>, chance level, with subjects kept in one fold and the epoch chosen on a separate validation split. The two runs differ in both respects.</p>
+  </div>
+</section>
+
+<section id="results">
+  <h2>Test-fold results</h2>
+  <p>One scan per subject, repeated nested cross-validation, and no test fold ever used for early stopping or selection. HBM-Net is on par with the strongest deep baselines and with a random forest on regional features; it is not significantly better than them.</p>
+  <div class="filters">
+    <label>Cohort <select id="f-cohort"><option>OASIS-1</option><option>ADNI-1</option></select></label>
+    <label>Setting <select id="f-set"><option value="primary">Primary (no MMSE)</option><option value="secondary">Secondary (MMSE added)</option></select></label>
+    <label>Metric <select id="f-metric"><option value="auc">AUC</option><option value="accuracy">Accuracy</option><option value="f1">Macro F1</option><option value="precision">Precision</option><option value="recall">Recall</option><option value="specificity">Specificity</option></select></label>
+  </div>
+  <p class="legend"><span><i class="m ours"></i>HBM-Net</span><span><i class="m deep"></i>deep baseline</span><span><i class="m tab"></i>tabular control</span><span>Line: ± one standard deviation over test folds</span></p>
+  <div class="chart"><div id="dots"></div></div>
+  <details><summary>Table of these values</summary><div class="scroll"><table id="table"></table></div></details>
+</section>
+
+<section id="ablation">
+  <h2>What each part contributes</h2>
+  <p>Change in pooled AUC when one part is removed, or when the branch may see only some stage groups (variant minus full model). Negative values mean the variant is worse. Removing the regional branch or keeping only stages V–VI hurts; the stage-wise encoders and the hierarchical head add interpretability without a measurable gain in accuracy.</p>
+  <p class="legend"><span><i class="m ours"></i>significant (p &lt; 0.05)</span><span><i class="m tab"></i>not significant</span><span>Line: bootstrap 95 % confidence interval</span></p>
+  <div class="two"><div><h3>OASIS-1</h3><div id="ab-OASIS-1" class="chart"></div></div><div><h3>ADNI-1</h3><div id="ab-ADNI-1" class="chart"></div></div></div>
+</section>
+
+<section id="reproduce">
+  <h2>Reproduce</h2>
+  <p>The repository builds both cohorts from your own downloads and regenerates the folds and predictions. No participant data are distributed.</p>
+  <div class="code"><button type="button" class="copy">Copy</button><pre><code>git clone https://github.com/xiaoyanLi629/HBM-Net.git
+cd HBM-Net
+pip install -r requirements.txt
+export HBMNET_ROOT=$PWD HBMNET_SCRATCH=$PWD/scratch
+mkdir -p data results scratch
+python code/r1_fetch_atlas.py</code></pre></div>
+  <p><a href="https://github.com/xiaoyanLi629/HBM-Net#reproduce">Full instructions in the README</a> and the <a href="https://github.com/xiaoyanLi629/HBM-Net/blob/main/PROTOCOL.md">evaluation protocol</a>.</p>
+</section>
+</main>
+
+<footer>
+  <p>Xiaoyan Li, Cuicui Jiang, Liwen Xu, Jiaoping Chen, Zijing Chen, Yutong Wang, Dongyuan Zhang and Juanjuan Ye. Accepted by CAAI Artificial Intelligence Research, 2026.</p>
+  <p>Data used in the study were obtained from the Alzheimer's Disease Neuroimaging Initiative (ADNI) database (adni.loni.usc.edu) and from OASIS-1. The 3D views use the Harvard–Oxford atlas (CC BY-SA 4.0) on the FreeSurfer fsaverage6 surface; see <a href="https://github.com/xiaoyanLi629/HBM-Net/blob/main/NOTICE.md">notices</a>. Research code, not a medical device.</p>
+</footer>
+<script type="module" src="app.js"></script>
+<script type="module" src="brain.js"></script>
+</body>
+</html>

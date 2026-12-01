@@ -1,0 +1,18 @@
+# participant-level data and derived files must never be committed
+/data/
+/results/
+/scratch/
+*.nii
+*.nii.gz
+*.hdr
+*.img
+*.npy
+*.npz
+*.csv
+*.xlsx
+*.zip
+*.pt
+*.pth
+*.mat
+__pycache__/
+.DS_Store

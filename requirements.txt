@@ -1,0 +1,21 @@
+torch==2.10.0
+torchvision==0.25.0
+timm==1.0.15
+numpy==1.23.0
+pandas==2.2.3
+scikit-learn==1.6.1
+scipy==1.13.1
+antspyx==0.6.3
+nibabel==5.3.2
+nilearn==0.11.1
+templateflow==25.1.2
+opencv-python-headless==4.10.0.84
+PyWavelets==1.8.0
+matplotlib==3.8.2
+seaborn==0.13.2
+openpyxl==3.1.5
+fvcore==0.1.5.post20221221
+Pillow==11.2.1
+scikit-image==0.24.0
+# only for re-rendering the brain surfaces of Figure 9
+pyvista==0.44.2

@@ -1,0 +1,80 @@
+--streams cnn --clin none --cvseed 99 --fold 0 --seed 0 --clin_lr 1e-2
+--streams roi --clin none --cvseed 99 --fold 0 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin none --wav 1 --cvseed 99 --fold 0 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo --wav 1 --cvseed 99 --fold 0 --seed 0 --clin_lr 1e-2
+--streams cnn --clin none --cvseed 99 --fold 1 --seed 0 --clin_lr 1e-2
+--streams roi --clin none --cvseed 99 --fold 1 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin none --wav 1 --cvseed 99 --fold 1 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo --wav 1 --cvseed 99 --fold 1 --seed 0 --clin_lr 1e-2
+--streams cnn --clin none --cvseed 99 --fold 2 --seed 0 --clin_lr 1e-2
+--streams roi --clin none --cvseed 99 --fold 2 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin none --wav 1 --cvseed 99 --fold 2 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo --wav 1 --cvseed 99 --fold 2 --seed 0 --clin_lr 1e-2
+--streams cnn --clin none --cvseed 99 --fold 3 --seed 0 --clin_lr 1e-2
+--streams roi --clin none --cvseed 99 --fold 3 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin none --wav 1 --cvseed 99 --fold 3 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo --wav 1 --cvseed 99 --fold 3 --seed 0 --clin_lr 1e-2
+--streams cnn --clin none --cvseed 99 --fold 4 --seed 0 --clin_lr 1e-2
+--streams roi --clin none --cvseed 99 --fold 4 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin none --wav 1 --cvseed 99 --fold 4 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo --wav 1 --cvseed 99 --fold 4 --seed 0 --clin_lr 1e-2
+--streams cnn --clin none --cvseed 99 --fold 0 --seed 1 --clin_lr 1e-2
+--streams roi --clin none --cvseed 99 --fold 0 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin none --wav 1 --cvseed 99 --fold 0 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --wav 1 --cvseed 99 --fold 0 --seed 1 --clin_lr 1e-2
+--streams cnn --clin none --cvseed 99 --fold 1 --seed 1 --clin_lr 1e-2
+--streams roi --clin none --cvseed 99 --fold 1 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin none --wav 1 --cvseed 99 --fold 1 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --wav 1 --cvseed 99 --fold 1 --seed 1 --clin_lr 1e-2
+--streams cnn --clin none --cvseed 99 --fold 2 --seed 1 --clin_lr 1e-2
+--streams roi --clin none --cvseed 99 --fold 2 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin none --wav 1 --cvseed 99 --fold 2 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --wav 1 --cvseed 99 --fold 2 --seed 1 --clin_lr 1e-2
+--streams cnn --clin none --cvseed 99 --fold 3 --seed 1 --clin_lr 1e-2
+--streams roi --clin none --cvseed 99 --fold 3 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin none --wav 1 --cvseed 99 --fold 3 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --wav 1 --cvseed 99 --fold 3 --seed 1 --clin_lr 1e-2
+--streams cnn --clin none --cvseed 99 --fold 4 --seed 1 --clin_lr 1e-2
+--streams roi --clin none --cvseed 99 --fold 4 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin none --wav 1 --cvseed 99 --fold 4 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --wav 1 --cvseed 99 --fold 4 --seed 1 --clin_lr 1e-2
+--streams cnn --clin none --cvseed 11 --fold 0 --seed 0 --clin_lr 1e-2
+--streams roi --clin none --cvseed 11 --fold 0 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin none --wav 1 --cvseed 11 --fold 0 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo --wav 1 --cvseed 11 --fold 0 --seed 0 --clin_lr 1e-2
+--streams cnn --clin none --cvseed 11 --fold 1 --seed 0 --clin_lr 1e-2
+--streams roi --clin none --cvseed 11 --fold 1 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin none --wav 1 --cvseed 11 --fold 1 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo --wav 1 --cvseed 11 --fold 1 --seed 0 --clin_lr 1e-2
+--streams cnn --clin none --cvseed 11 --fold 2 --seed 0 --clin_lr 1e-2
+--streams roi --clin none --cvseed 11 --fold 2 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin none --wav 1 --cvseed 11 --fold 2 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo --wav 1 --cvseed 11 --fold 2 --seed 0 --clin_lr 1e-2
+--streams cnn --clin none --cvseed 11 --fold 3 --seed 0 --clin_lr 1e-2
+--streams roi --clin none --cvseed 11 --fold 3 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin none --wav 1 --cvseed 11 --fold 3 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo --wav 1 --cvseed 11 --fold 3 --seed 0 --clin_lr 1e-2
+--streams cnn --clin none --cvseed 11 --fold 4 --seed 0 --clin_lr 1e-2
+--streams roi --clin none --cvseed 11 --fold 4 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin none --wav 1 --cvseed 11 --fold 4 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo --wav 1 --cvseed 11 --fold 4 --seed 0 --clin_lr 1e-2
+--streams cnn --clin none --cvseed 11 --fold 0 --seed 1 --clin_lr 1e-2
+--streams roi --clin none --cvseed 11 --fold 0 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin none --wav 1 --cvseed 11 --fold 0 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --wav 1 --cvseed 11 --fold 0 --seed 1 --clin_lr 1e-2
+--streams cnn --clin none --cvseed 11 --fold 1 --seed 1 --clin_lr 1e-2
+--streams roi --clin none --cvseed 11 --fold 1 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin none --wav 1 --cvseed 11 --fold 1 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --wav 1 --cvseed 11 --fold 1 --seed 1 --clin_lr 1e-2
+--streams cnn --clin none --cvseed 11 --fold 2 --seed 1 --clin_lr 1e-2
+--streams roi --clin none --cvseed 11 --fold 2 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin none --wav 1 --cvseed 11 --fold 2 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --wav 1 --cvseed 11 --fold 2 --seed 1 --clin_lr 1e-2
+--streams cnn --clin none --cvseed 11 --fold 3 --seed 1 --clin_lr 1e-2
+--streams roi --clin none --cvseed 11 --fold 3 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin none --wav 1 --cvseed 11 --fold 3 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --wav 1 --cvseed 11 --fold 3 --seed 1 --clin_lr 1e-2
+--streams cnn --clin none --cvseed 11 --fold 4 --seed 1 --clin_lr 1e-2
+--streams roi --clin none --cvseed 11 --fold 4 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin none --wav 1 --cvseed 11 --fold 4 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --wav 1 --cvseed 11 --fold 4 --seed 1 --clin_lr 1e-2

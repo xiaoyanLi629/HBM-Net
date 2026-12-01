@@ -1,0 +1,317 @@
+--model flamingo_style --lr 1e-4 --clin demo_mmse --cvseed 11 --fold 2 --seed 1
+--model efficientnetv2_s --lr 1e-4 --cvseed 11 --fold 2 --seed 1
+--model maxvit_tiny --lr 1e-4 --cvseed 11 --fold 2 --seed 1
+--model transunet --lr 1e-4 --cvseed 11 --fold 2 --seed 1
+--model swin_base --lr 3e-5 --cvseed 11 --fold 2 --seed 1
+--model deit3_base --lr 3e-5 --cvseed 11 --fold 2 --seed 1
+--model convnext_tiny --lr 1e-5 --cvseed 11 --fold 2 --seed 1
+--model vit_base --lr 1e-5 --cvseed 11 --fold 2 --seed 1
+--model medvit --lr 1e-5 --cvseed 11 --fold 2 --seed 1
+--model clip_fusion --lr 1e-4 --clin demo --cvseed 99 --fold 0 --seed 0
+--model clip_fusion --lr 1e-4 --clin demo_mmse --cvseed 99 --fold 0 --seed 0
+--model blip_fusion --lr 1e-4 --clin demo --cvseed 99 --fold 0 --seed 0
+--model blip_fusion --lr 1e-4 --clin demo_mmse --cvseed 99 --fold 0 --seed 0
+--model flamingo_style --lr 1e-4 --clin demo --cvseed 99 --fold 0 --seed 0
+--model flamingo_style --lr 1e-4 --clin demo_mmse --cvseed 99 --fold 0 --seed 0
+--model efficientnetv2_s --lr 1e-4 --cvseed 99 --fold 0 --seed 0
+--model maxvit_tiny --lr 1e-4 --cvseed 99 --fold 0 --seed 0
+--model transunet --lr 1e-4 --cvseed 99 --fold 0 --seed 0
+--model clip_fusion --lr 1e-4 --clin demo --cvseed 11 --fold 3 --seed 1
+--model swin_base --lr 3e-5 --cvseed 99 --fold 0 --seed 0
+--model deit3_base --lr 3e-5 --cvseed 99 --fold 0 --seed 0
+--model clip_fusion --lr 1e-4 --clin demo_mmse --cvseed 11 --fold 3 --seed 1
+--model convnext_tiny --lr 1e-5 --cvseed 99 --fold 0 --seed 0
+--model blip_fusion --lr 1e-4 --clin demo --cvseed 11 --fold 3 --seed 1
+--model vit_base --lr 1e-5 --cvseed 99 --fold 0 --seed 0
+--model blip_fusion --lr 1e-4 --clin demo_mmse --cvseed 11 --fold 3 --seed 1
+--model medvit --lr 1e-5 --cvseed 99 --fold 0 --seed 0
+--model flamingo_style --lr 1e-4 --clin demo --cvseed 11 --fold 3 --seed 1
+--model flamingo_style --lr 1e-4 --clin demo_mmse --cvseed 11 --fold 3 --seed 1
+--model efficientnetv2_s --lr 1e-4 --cvseed 11 --fold 3 --seed 1
+--model maxvit_tiny --lr 1e-4 --cvseed 11 --fold 3 --seed 1
+--model transunet --lr 1e-4 --cvseed 11 --fold 3 --seed 1
+--model swin_base --lr 3e-5 --cvseed 11 --fold 3 --seed 1
+--model deit3_base --lr 3e-5 --cvseed 11 --fold 3 --seed 1
+--model convnext_tiny --lr 1e-5 --cvseed 11 --fold 3 --seed 1
+--model vit_base --lr 1e-5 --cvseed 11 --fold 3 --seed 1
+--model medvit --lr 1e-5 --cvseed 11 --fold 3 --seed 1
+--model clip_fusion --lr 1e-4 --clin demo --cvseed 99 --fold 1 --seed 0
+--model clip_fusion --lr 1e-4 --clin demo_mmse --cvseed 99 --fold 1 --seed 0
+--model blip_fusion --lr 1e-4 --clin demo --cvseed 99 --fold 1 --seed 0
+--model blip_fusion --lr 1e-4 --clin demo_mmse --cvseed 99 --fold 1 --seed 0
+--model flamingo_style --lr 1e-4 --clin demo --cvseed 99 --fold 1 --seed 0
+--model flamingo_style --lr 1e-4 --clin demo_mmse --cvseed 99 --fold 1 --seed 0
+--model efficientnetv2_s --lr 1e-4 --cvseed 99 --fold 1 --seed 0
+--model maxvit_tiny --lr 1e-4 --cvseed 99 --fold 1 --seed 0
+--model clip_fusion --lr 1e-4 --clin demo --cvseed 11 --fold 4 --seed 1
+--model transunet --lr 1e-4 --cvseed 99 --fold 1 --seed 0
+--model clip_fusion --lr 1e-4 --clin demo_mmse --cvseed 11 --fold 4 --seed 1
+--model swin_base --lr 3e-5 --cvseed 99 --fold 1 --seed 0
+--model blip_fusion --lr 1e-4 --clin demo --cvseed 11 --fold 4 --seed 1
+--model deit3_base --lr 3e-5 --cvseed 99 --fold 1 --seed 0
+--model convnext_tiny --lr 1e-5 --cvseed 99 --fold 1 --seed 0
+--model vit_base --lr 1e-5 --cvseed 99 --fold 1 --seed 0
+--model medvit --lr 1e-5 --cvseed 99 --fold 1 --seed 0
+--model blip_fusion --lr 1e-4 --clin demo_mmse --cvseed 11 --fold 4 --seed 1
+--model flamingo_style --lr 1e-4 --clin demo --cvseed 11 --fold 4 --seed 1
+--model flamingo_style --lr 1e-4 --clin demo_mmse --cvseed 11 --fold 4 --seed 1
+--model efficientnetv2_s --lr 1e-4 --cvseed 11 --fold 4 --seed 1
+--model maxvit_tiny --lr 1e-4 --cvseed 11 --fold 4 --seed 1
+--model transunet --lr 1e-4 --cvseed 11 --fold 4 --seed 1
+--model swin_base --lr 3e-5 --cvseed 11 --fold 4 --seed 1
+--model deit3_base --lr 3e-5 --cvseed 11 --fold 4 --seed 1
+--model clip_fusion --lr 1e-4 --clin demo --cvseed 99 --fold 2 --seed 0
+--model convnext_tiny --lr 1e-5 --cvseed 11 --fold 4 --seed 1
+--model clip_fusion --lr 1e-4 --clin demo_mmse --cvseed 99 --fold 2 --seed 0
+--model vit_base --lr 1e-5 --cvseed 11 --fold 4 --seed 1
+--model blip_fusion --lr 1e-4 --clin demo --cvseed 99 --fold 2 --seed 0
+--model medvit --lr 1e-5 --cvseed 11 --fold 4 --seed 1
+--model blip_fusion --lr 1e-4 --clin demo_mmse --cvseed 99 --fold 2 --seed 0
+--model flamingo_style --lr 1e-4 --clin demo --cvseed 99 --fold 2 --seed 0
+--model flamingo_style --lr 1e-4 --clin demo_mmse --cvseed 99 --fold 2 --seed 0
+--model efficientnetv2_s --lr 1e-4 --cvseed 99 --fold 2 --seed 0
+--model maxvit_tiny --lr 1e-4 --cvseed 99 --fold 2 --seed 0
+--model transunet --lr 1e-4 --cvseed 99 --fold 2 --seed 0
+--model swin_base --lr 3e-5 --cvseed 99 --fold 2 --seed 0
+--model deit3_base --lr 3e-5 --cvseed 99 --fold 2 --seed 0
+--model convnext_tiny --lr 1e-5 --cvseed 99 --fold 2 --seed 0
+--model vit_base --lr 1e-5 --cvseed 99 --fold 2 --seed 0
+--model medvit --lr 1e-5 --cvseed 99 --fold 2 --seed 0
+--model clip_fusion --lr 1e-4 --clin demo --cvseed 99 --fold 3 --seed 0
+--model clip_fusion --lr 1e-4 --clin demo_mmse --cvseed 99 --fold 3 --seed 0
+--model blip_fusion --lr 1e-4 --clin demo --cvseed 99 --fold 3 --seed 0
+--model blip_fusion --lr 1e-4 --clin demo_mmse --cvseed 99 --fold 3 --seed 0
+--model flamingo_style --lr 1e-4 --clin demo --cvseed 99 --fold 3 --seed 0
+--model flamingo_style --lr 1e-4 --clin demo_mmse --cvseed 99 --fold 3 --seed 0
+--model efficientnetv2_s --lr 1e-4 --cvseed 99 --fold 3 --seed 0
+--model maxvit_tiny --lr 1e-4 --cvseed 99 --fold 3 --seed 0
+--model transunet --lr 1e-4 --cvseed 99 --fold 3 --seed 0
+--model swin_base --lr 3e-5 --cvseed 99 --fold 3 --seed 0
+--model deit3_base --lr 3e-5 --cvseed 99 --fold 3 --seed 0
+--model convnext_tiny --lr 1e-5 --cvseed 99 --fold 3 --seed 0
+--model vit_base --lr 1e-5 --cvseed 99 --fold 3 --seed 0
+--model medvit --lr 1e-5 --cvseed 99 --fold 3 --seed 0
+--model clip_fusion --lr 1e-4 --clin demo --cvseed 99 --fold 4 --seed 0
+--model clip_fusion --lr 1e-4 --clin demo_mmse --cvseed 99 --fold 4 --seed 0
+--model blip_fusion --lr 1e-4 --clin demo --cvseed 99 --fold 4 --seed 0
+--model blip_fusion --lr 1e-4 --clin demo_mmse --cvseed 99 --fold 4 --seed 0
+--model flamingo_style --lr 1e-4 --clin demo --cvseed 99 --fold 4 --seed 0
+--model flamingo_style --lr 1e-4 --clin demo_mmse --cvseed 99 --fold 4 --seed 0
+--model efficientnetv2_s --lr 1e-4 --cvseed 99 --fold 4 --seed 0
+--model maxvit_tiny --lr 1e-4 --cvseed 99 --fold 4 --seed 0
+--model transunet --lr 1e-4 --cvseed 99 --fold 4 --seed 0
+--model swin_base --lr 3e-5 --cvseed 99 --fold 4 --seed 0
+--model deit3_base --lr 3e-5 --cvseed 99 --fold 4 --seed 0
+--model convnext_tiny --lr 1e-5 --cvseed 99 --fold 4 --seed 0
+--model vit_base --lr 1e-5 --cvseed 99 --fold 4 --seed 0
+--model medvit --lr 1e-5 --cvseed 99 --fold 4 --seed 0
+--model clip_fusion --lr 1e-4 --clin demo --cvseed 99 --fold 0 --seed 1
+--model clip_fusion --lr 1e-4 --clin demo_mmse --cvseed 99 --fold 0 --seed 1
+--model blip_fusion --lr 1e-4 --clin demo --cvseed 99 --fold 0 --seed 1
+--model blip_fusion --lr 1e-4 --clin demo_mmse --cvseed 99 --fold 0 --seed 1
+--model flamingo_style --lr 1e-4 --clin demo --cvseed 99 --fold 0 --seed 1
+--model flamingo_style --lr 1e-4 --clin demo_mmse --cvseed 99 --fold 0 --seed 1
+--model efficientnetv2_s --lr 1e-4 --cvseed 99 --fold 0 --seed 1
+--model maxvit_tiny --lr 1e-4 --cvseed 99 --fold 0 --seed 1
+--model transunet --lr 1e-4 --cvseed 99 --fold 0 --seed 1
+--model swin_base --lr 3e-5 --cvseed 99 --fold 0 --seed 1
+--model deit3_base --lr 3e-5 --cvseed 99 --fold 0 --seed 1
+--model convnext_tiny --lr 1e-5 --cvseed 99 --fold 0 --seed 1
+--model vit_base --lr 1e-5 --cvseed 99 --fold 0 --seed 1
+--model medvit --lr 1e-5 --cvseed 99 --fold 0 --seed 1
+--model clip_fusion --lr 1e-4 --clin demo --cvseed 99 --fold 1 --seed 1
+--model clip_fusion --lr 1e-4 --clin demo_mmse --cvseed 99 --fold 1 --seed 1
+--model blip_fusion --lr 1e-4 --clin demo --cvseed 99 --fold 1 --seed 1
+--model blip_fusion --lr 1e-4 --clin demo_mmse --cvseed 99 --fold 1 --seed 1
+--model flamingo_style --lr 1e-4 --clin demo --cvseed 99 --fold 1 --seed 1
+--model flamingo_style --lr 1e-4 --clin demo_mmse --cvseed 99 --fold 1 --seed 1
+--model efficientnetv2_s --lr 1e-4 --cvseed 99 --fold 1 --seed 1
+--model maxvit_tiny --lr 1e-4 --cvseed 99 --fold 1 --seed 1
+--model transunet --lr 1e-4 --cvseed 99 --fold 1 --seed 1
+--model swin_base --lr 3e-5 --cvseed 99 --fold 1 --seed 1
+--model deit3_base --lr 3e-5 --cvseed 99 --fold 1 --seed 1
+--model convnext_tiny --lr 1e-5 --cvseed 99 --fold 1 --seed 1
+--model vit_base --lr 1e-5 --cvseed 99 --fold 1 --seed 1
+--model medvit --lr 1e-5 --cvseed 99 --fold 1 --seed 1
+--model clip_fusion --lr 1e-4 --clin demo --cvseed 99 --fold 2 --seed 1
+--model clip_fusion --lr 1e-4 --clin demo_mmse --cvseed 99 --fold 2 --seed 1
+--model blip_fusion --lr 1e-4 --clin demo --cvseed 99 --fold 2 --seed 1
+--model blip_fusion --lr 1e-4 --clin demo_mmse --cvseed 99 --fold 2 --seed 1
+--model flamingo_style --lr 1e-4 --clin demo --cvseed 99 --fold 2 --seed 1
+--model flamingo_style --lr 1e-4 --clin demo_mmse --cvseed 99 --fold 2 --seed 1
+--model efficientnetv2_s --lr 1e-4 --cvseed 99 --fold 2 --seed 1
+--model maxvit_tiny --lr 1e-4 --cvseed 99 --fold 2 --seed 1
+--model transunet --lr 1e-4 --cvseed 99 --fold 2 --seed 1
+--model swin_base --lr 3e-5 --cvseed 99 --fold 2 --seed 1
+--model deit3_base --lr 3e-5 --cvseed 99 --fold 2 --seed 1
+--model convnext_tiny --lr 1e-5 --cvseed 99 --fold 2 --seed 1
+--model vit_base --lr 1e-5 --cvseed 99 --fold 2 --seed 1
+--model medvit --lr 1e-5 --cvseed 99 --fold 2 --seed 1
+--model clip_fusion --lr 1e-4 --clin demo --cvseed 99 --fold 3 --seed 1
+--model clip_fusion --lr 1e-4 --clin demo_mmse --cvseed 99 --fold 3 --seed 1
+--model blip_fusion --lr 1e-4 --clin demo --cvseed 99 --fold 3 --seed 1
+--model blip_fusion --lr 1e-4 --clin demo_mmse --cvseed 99 --fold 3 --seed 1
+--model flamingo_style --lr 1e-4 --clin demo --cvseed 99 --fold 3 --seed 1
+--model flamingo_style --lr 1e-4 --clin demo_mmse --cvseed 99 --fold 3 --seed 1
+--model efficientnetv2_s --lr 1e-4 --cvseed 99 --fold 3 --seed 1
+--model maxvit_tiny --lr 1e-4 --cvseed 99 --fold 3 --seed 1
+--model transunet --lr 1e-4 --cvseed 99 --fold 3 --seed 1
+--model swin_base --lr 3e-5 --cvseed 99 --fold 3 --seed 1
+--model deit3_base --lr 3e-5 --cvseed 99 --fold 3 --seed 1
+--model convnext_tiny --lr 1e-5 --cvseed 99 --fold 3 --seed 1
+--model vit_base --lr 1e-5 --cvseed 99 --fold 3 --seed 1
+--model medvit --lr 1e-5 --cvseed 99 --fold 3 --seed 1
+--model clip_fusion --lr 1e-4 --clin demo --cvseed 99 --fold 4 --seed 1
+--model clip_fusion --lr 1e-4 --clin demo_mmse --cvseed 99 --fold 4 --seed 1
+--model blip_fusion --lr 1e-4 --clin demo --cvseed 99 --fold 4 --seed 1
+--model blip_fusion --lr 1e-4 --clin demo_mmse --cvseed 99 --fold 4 --seed 1
+--model flamingo_style --lr 1e-4 --clin demo --cvseed 99 --fold 4 --seed 1
+--model flamingo_style --lr 1e-4 --clin demo_mmse --cvseed 99 --fold 4 --seed 1
+--model efficientnetv2_s --lr 1e-4 --cvseed 99 --fold 4 --seed 1
+--model maxvit_tiny --lr 1e-4 --cvseed 99 --fold 4 --seed 1
+--model transunet --lr 1e-4 --cvseed 99 --fold 4 --seed 1
+--model swin_base --lr 3e-5 --cvseed 99 --fold 4 --seed 1
+--model deit3_base --lr 3e-5 --cvseed 99 --fold 4 --seed 1
+--model convnext_tiny --lr 1e-5 --cvseed 99 --fold 4 --seed 1
+--model vit_base --lr 1e-5 --cvseed 99 --fold 4 --seed 1
+--model medvit --lr 1e-5 --cvseed 99 --fold 4 --seed 1
+--model clip_fusion --lr 1e-4 --clin demo --cvseed 11 --fold 0 --seed 0
+--model clip_fusion --lr 1e-4 --clin demo_mmse --cvseed 11 --fold 0 --seed 0
+--model blip_fusion --lr 1e-4 --clin demo --cvseed 11 --fold 0 --seed 0
+--model blip_fusion --lr 1e-4 --clin demo_mmse --cvseed 11 --fold 0 --seed 0
+--model flamingo_style --lr 1e-4 --clin demo --cvseed 11 --fold 0 --seed 0
+--model flamingo_style --lr 1e-4 --clin demo_mmse --cvseed 11 --fold 0 --seed 0
+--model efficientnetv2_s --lr 1e-4 --cvseed 11 --fold 0 --seed 0
+--model maxvit_tiny --lr 1e-4 --cvseed 11 --fold 0 --seed 0
+--model transunet --lr 1e-4 --cvseed 11 --fold 0 --seed 0
+--model swin_base --lr 3e-5 --cvseed 11 --fold 0 --seed 0
+--model deit3_base --lr 3e-5 --cvseed 11 --fold 0 --seed 0
+--model convnext_tiny --lr 1e-5 --cvseed 11 --fold 0 --seed 0
+--model vit_base --lr 1e-5 --cvseed 11 --fold 0 --seed 0
+--model medvit --lr 1e-5 --cvseed 11 --fold 0 --seed 0
+--model clip_fusion --lr 1e-4 --clin demo --cvseed 11 --fold 1 --seed 0
+--model clip_fusion --lr 1e-4 --clin demo_mmse --cvseed 11 --fold 1 --seed 0
+--model blip_fusion --lr 1e-4 --clin demo --cvseed 11 --fold 1 --seed 0
+--model blip_fusion --lr 1e-4 --clin demo_mmse --cvseed 11 --fold 1 --seed 0
+--model flamingo_style --lr 1e-4 --clin demo --cvseed 11 --fold 1 --seed 0
+--model flamingo_style --lr 1e-4 --clin demo_mmse --cvseed 11 --fold 1 --seed 0
+--model efficientnetv2_s --lr 1e-4 --cvseed 11 --fold 1 --seed 0
+--model maxvit_tiny --lr 1e-4 --cvseed 11 --fold 1 --seed 0
+--model transunet --lr 1e-4 --cvseed 11 --fold 1 --seed 0
+--model swin_base --lr 3e-5 --cvseed 11 --fold 1 --seed 0
+--model deit3_base --lr 3e-5 --cvseed 11 --fold 1 --seed 0
+--model convnext_tiny --lr 1e-5 --cvseed 11 --fold 1 --seed 0
+--model vit_base --lr 1e-5 --cvseed 11 --fold 1 --seed 0
+--model medvit --lr 1e-5 --cvseed 11 --fold 1 --seed 0
+--model clip_fusion --lr 1e-4 --clin demo --cvseed 11 --fold 2 --seed 0
+--model clip_fusion --lr 1e-4 --clin demo_mmse --cvseed 11 --fold 2 --seed 0
+--model blip_fusion --lr 1e-4 --clin demo --cvseed 11 --fold 2 --seed 0
+--model blip_fusion --lr 1e-4 --clin demo_mmse --cvseed 11 --fold 2 --seed 0
+--model flamingo_style --lr 1e-4 --clin demo --cvseed 11 --fold 2 --seed 0
+--model flamingo_style --lr 1e-4 --clin demo_mmse --cvseed 11 --fold 2 --seed 0
+--model efficientnetv2_s --lr 1e-4 --cvseed 11 --fold 2 --seed 0
+--model maxvit_tiny --lr 1e-4 --cvseed 11 --fold 2 --seed 0
+--model transunet --lr 1e-4 --cvseed 11 --fold 2 --seed 0
+--model swin_base --lr 3e-5 --cvseed 11 --fold 2 --seed 0
+--model deit3_base --lr 3e-5 --cvseed 11 --fold 2 --seed 0
+--model convnext_tiny --lr 1e-5 --cvseed 11 --fold 2 --seed 0
+--model vit_base --lr 1e-5 --cvseed 11 --fold 2 --seed 0
+--model medvit --lr 1e-5 --cvseed 11 --fold 2 --seed 0
+--model clip_fusion --lr 1e-4 --clin demo --cvseed 11 --fold 3 --seed 0
+--model clip_fusion --lr 1e-4 --clin demo_mmse --cvseed 11 --fold 3 --seed 0
+--model blip_fusion --lr 1e-4 --clin demo --cvseed 11 --fold 3 --seed 0
+--model blip_fusion --lr 1e-4 --clin demo_mmse --cvseed 11 --fold 3 --seed 0
+--model flamingo_style --lr 1e-4 --clin demo --cvseed 11 --fold 3 --seed 0
+--model flamingo_style --lr 1e-4 --clin demo_mmse --cvseed 11 --fold 3 --seed 0
+--model efficientnetv2_s --lr 1e-4 --cvseed 11 --fold 3 --seed 0
+--model maxvit_tiny --lr 1e-4 --cvseed 11 --fold 3 --seed 0
+--model transunet --lr 1e-4 --cvseed 11 --fold 3 --seed 0
+--model swin_base --lr 3e-5 --cvseed 11 --fold 3 --seed 0
+--model deit3_base --lr 3e-5 --cvseed 11 --fold 3 --seed 0
+--model convnext_tiny --lr 1e-5 --cvseed 11 --fold 3 --seed 0
+--model vit_base --lr 1e-5 --cvseed 11 --fold 3 --seed 0
+--model medvit --lr 1e-5 --cvseed 11 --fold 3 --seed 0
+--model clip_fusion --lr 1e-4 --clin demo --cvseed 11 --fold 4 --seed 0
+--model clip_fusion --lr 1e-4 --clin demo_mmse --cvseed 11 --fold 4 --seed 0
+--model blip_fusion --lr 1e-4 --clin demo --cvseed 11 --fold 4 --seed 0
+--model blip_fusion --lr 1e-4 --clin demo_mmse --cvseed 11 --fold 4 --seed 0
+--model flamingo_style --lr 1e-4 --clin demo --cvseed 11 --fold 4 --seed 0
+--model flamingo_style --lr 1e-4 --clin demo_mmse --cvseed 11 --fold 4 --seed 0
+--model efficientnetv2_s --lr 1e-4 --cvseed 11 --fold 4 --seed 0
+--model maxvit_tiny --lr 1e-4 --cvseed 11 --fold 4 --seed 0
+--model transunet --lr 1e-4 --cvseed 11 --fold 4 --seed 0
+--model swin_base --lr 3e-5 --cvseed 11 --fold 4 --seed 0
+--model deit3_base --lr 3e-5 --cvseed 11 --fold 4 --seed 0
+--model convnext_tiny --lr 1e-5 --cvseed 11 --fold 4 --seed 0
+--model vit_base --lr 1e-5 --cvseed 11 --fold 4 --seed 0
+--model medvit --lr 1e-5 --cvseed 11 --fold 4 --seed 0
+--model clip_fusion --lr 1e-4 --clin demo --cvseed 11 --fold 0 --seed 1
+--model clip_fusion --lr 1e-4 --clin demo_mmse --cvseed 11 --fold 0 --seed 1
+--model blip_fusion --lr 1e-4 --clin demo --cvseed 11 --fold 0 --seed 1
+--model blip_fusion --lr 1e-4 --clin demo_mmse --cvseed 11 --fold 0 --seed 1
+--model flamingo_style --lr 1e-4 --clin demo --cvseed 11 --fold 0 --seed 1
+--model flamingo_style --lr 1e-4 --clin demo_mmse --cvseed 11 --fold 0 --seed 1
+--model efficientnetv2_s --lr 1e-4 --cvseed 11 --fold 0 --seed 1
+--model maxvit_tiny --lr 1e-4 --cvseed 11 --fold 0 --seed 1
+--model transunet --lr 1e-4 --cvseed 11 --fold 0 --seed 1
+--model swin_base --lr 3e-5 --cvseed 11 --fold 0 --seed 1
+--model deit3_base --lr 3e-5 --cvseed 11 --fold 0 --seed 1
+--model convnext_tiny --lr 1e-5 --cvseed 11 --fold 0 --seed 1
+--model vit_base --lr 1e-5 --cvseed 11 --fold 0 --seed 1
+--model medvit --lr 1e-5 --cvseed 11 --fold 0 --seed 1
+--model clip_fusion --lr 1e-4 --clin demo --cvseed 11 --fold 1 --seed 1
+--model clip_fusion --lr 1e-4 --clin demo_mmse --cvseed 11 --fold 1 --seed 1
+--model blip_fusion --lr 1e-4 --clin demo --cvseed 11 --fold 1 --seed 1
+--model blip_fusion --lr 1e-4 --clin demo_mmse --cvseed 11 --fold 1 --seed 1
+--model flamingo_style --lr 1e-4 --clin demo --cvseed 11 --fold 1 --seed 1
+--model flamingo_style --lr 1e-4 --clin demo_mmse --cvseed 11 --fold 1 --seed 1
+--model efficientnetv2_s --lr 1e-4 --cvseed 11 --fold 1 --seed 1
+--model maxvit_tiny --lr 1e-4 --cvseed 11 --fold 1 --seed 1
+--model transunet --lr 1e-4 --cvseed 11 --fold 1 --seed 1
+--model swin_base --lr 3e-5 --cvseed 11 --fold 1 --seed 1
+--model deit3_base --lr 3e-5 --cvseed 11 --fold 1 --seed 1
+--model convnext_tiny --lr 1e-5 --cvseed 11 --fold 1 --seed 1
+--model vit_base --lr 1e-5 --cvseed 11 --fold 1 --seed 1
+--model medvit --lr 1e-5 --cvseed 11 --fold 1 --seed 1
+--model clip_fusion --lr 1e-4 --clin demo --cvseed 11 --fold 2 --seed 1
+--model clip_fusion --lr 1e-4 --clin demo_mmse --cvseed 11 --fold 2 --seed 1
+--model blip_fusion --lr 1e-4 --clin demo --cvseed 11 --fold 2 --seed 1
+--model blip_fusion --lr 1e-4 --clin demo_mmse --cvseed 11 --fold 2 --seed 1
+--model flamingo_style --lr 1e-4 --clin demo --cvseed 11 --fold 2 --seed 1
+--model flamingo_style --lr 1e-4 --clin demo_mmse --cvseed 11 --fold 2 --seed 1
+--model efficientnetv2_s --lr 1e-4 --cvseed 11 --fold 2 --seed 1
+--model maxvit_tiny --lr 1e-4 --cvseed 11 --fold 2 --seed 1
+--model transunet --lr 1e-4 --cvseed 11 --fold 2 --seed 1
+--model swin_base --lr 3e-5 --cvseed 11 --fold 2 --seed 1
+--model deit3_base --lr 3e-5 --cvseed 11 --fold 2 --seed 1
+--model convnext_tiny --lr 1e-5 --cvseed 11 --fold 2 --seed 1
+--model vit_base --lr 1e-5 --cvseed 11 --fold 2 --seed 1
+--model medvit --lr 1e-5 --cvseed 11 --fold 2 --seed 1
+--model clip_fusion --lr 1e-4 --clin demo --cvseed 11 --fold 3 --seed 1
+--model clip_fusion --lr 1e-4 --clin demo_mmse --cvseed 11 --fold 3 --seed 1
+--model blip_fusion --lr 1e-4 --clin demo --cvseed 11 --fold 3 --seed 1
+--model blip_fusion --lr 1e-4 --clin demo_mmse --cvseed 11 --fold 3 --seed 1
+--model flamingo_style --lr 1e-4 --clin demo --cvseed 11 --fold 3 --seed 1
+--model flamingo_style --lr 1e-4 --clin demo_mmse --cvseed 11 --fold 3 --seed 1
+--model efficientnetv2_s --lr 1e-4 --cvseed 11 --fold 3 --seed 1
+--model maxvit_tiny --lr 1e-4 --cvseed 11 --fold 3 --seed 1
+--model transunet --lr 1e-4 --cvseed 11 --fold 3 --seed 1
+--model swin_base --lr 3e-5 --cvseed 11 --fold 3 --seed 1
+--model deit3_base --lr 3e-5 --cvseed 11 --fold 3 --seed 1
+--model convnext_tiny --lr 1e-5 --cvseed 11 --fold 3 --seed 1
+--model vit_base --lr 1e-5 --cvseed 11 --fold 3 --seed 1
+--model medvit --lr 1e-5 --cvseed 11 --fold 3 --seed 1
+--model clip_fusion --lr 1e-4 --clin demo --cvseed 11 --fold 4 --seed 1
+--model clip_fusion --lr 1e-4 --clin demo_mmse --cvseed 11 --fold 4 --seed 1
+--model blip_fusion --lr 1e-4 --clin demo --cvseed 11 --fold 4 --seed 1
+--model blip_fusion --lr 1e-4 --clin demo_mmse --cvseed 11 --fold 4 --seed 1
+--model flamingo_style --lr 1e-4 --clin demo --cvseed 11 --fold 4 --seed 1
+--model flamingo_style --lr 1e-4 --clin demo_mmse --cvseed 11 --fold 4 --seed 1
+--model efficientnetv2_s --lr 1e-4 --cvseed 11 --fold 4 --seed 1
+--model maxvit_tiny --lr 1e-4 --cvseed 11 --fold 4 --seed 1
+--model transunet --lr 1e-4 --cvseed 11 --fold 4 --seed 1
+--model swin_base --lr 3e-5 --cvseed 11 --fold 4 --seed 1
+--model deit3_base --lr 3e-5 --cvseed 11 --fold 4 --seed 1
+--model convnext_tiny --lr 1e-5 --cvseed 11 --fold 4 --seed 1
+--model vit_base --lr 1e-5 --cvseed 11 --fold 4 --seed 1
+--model medvit --lr 1e-5 --cvseed 11 --fold 4 --seed 1

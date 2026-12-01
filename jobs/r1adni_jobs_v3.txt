@@ -1,0 +1,330 @@
+--streams cnn+roi --clin demo --cvseed 99 --fold 0 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo_mmse --cvseed 99 --fold 0 --seed 0 --clin_lr 1e-2
+--streams cnn --clin demo --cvseed 99 --fold 0 --seed 0 --clin_lr 1e-2
+--streams roi --clin demo --cvseed 99 --fold 0 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin none --cvseed 99 --fold 0 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stage_enc 0 --cvseed 99 --fold 0 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo --hier 0 --cvseed 99 --fold 0 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 1 --cvseed 99 --fold 0 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 2 --cvseed 99 --fold 0 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 3 --cvseed 99 --fold 0 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo --cvseed 11 --fold 3 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 12 --cvseed 99 --fold 0 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo_mmse --cvseed 11 --fold 3 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 23 --cvseed 99 --fold 0 --seed 0 --clin_lr 1e-2
+--streams cnn --clin demo --cvseed 11 --fold 3 --seed 1 --clin_lr 1e-2
+--streams cnn --clin demo_mmse --cvseed 99 --fold 0 --seed 0 --clin_lr 1e-2
+--streams roi --clin demo --cvseed 11 --fold 3 --seed 1 --clin_lr 1e-2
+--streams roi --clin demo_mmse --cvseed 99 --fold 0 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin none --cvseed 11 --fold 3 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin mmse --cvseed 99 --fold 0 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stage_enc 0 --cvseed 11 --fold 3 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --hier 0 --cvseed 11 --fold 3 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 1 --cvseed 11 --fold 3 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 2 --cvseed 11 --fold 3 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 3 --cvseed 11 --fold 3 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 12 --cvseed 11 --fold 3 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 23 --cvseed 11 --fold 3 --seed 1 --clin_lr 1e-2
+--streams cnn --clin demo_mmse --cvseed 11 --fold 3 --seed 1 --clin_lr 1e-2
+--streams roi --clin demo_mmse --cvseed 11 --fold 3 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin mmse --cvseed 11 --fold 3 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --cvseed 99 --fold 1 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo_mmse --cvseed 99 --fold 1 --seed 0 --clin_lr 1e-2
+--streams cnn --clin demo --cvseed 99 --fold 1 --seed 0 --clin_lr 1e-2
+--streams roi --clin demo --cvseed 99 --fold 1 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin none --cvseed 99 --fold 1 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stage_enc 0 --cvseed 99 --fold 1 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo --hier 0 --cvseed 99 --fold 1 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo --cvseed 11 --fold 4 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 1 --cvseed 99 --fold 1 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo_mmse --cvseed 11 --fold 4 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 2 --cvseed 99 --fold 1 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 3 --cvseed 99 --fold 1 --seed 0 --clin_lr 1e-2
+--streams cnn --clin demo --cvseed 11 --fold 4 --seed 1 --clin_lr 1e-2
+--streams roi --clin demo --cvseed 11 --fold 4 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 12 --cvseed 99 --fold 1 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin none --cvseed 11 --fold 4 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 23 --cvseed 99 --fold 1 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stage_enc 0 --cvseed 11 --fold 4 --seed 1 --clin_lr 1e-2
+--streams cnn --clin demo_mmse --cvseed 99 --fold 1 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo --hier 0 --cvseed 11 --fold 4 --seed 1 --clin_lr 1e-2
+--streams roi --clin demo_mmse --cvseed 99 --fold 1 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 1 --cvseed 11 --fold 4 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin mmse --cvseed 99 --fold 1 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 2 --cvseed 11 --fold 4 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 3 --cvseed 11 --fold 4 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 12 --cvseed 11 --fold 4 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 23 --cvseed 11 --fold 4 --seed 1 --clin_lr 1e-2
+--streams cnn --clin demo_mmse --cvseed 11 --fold 4 --seed 1 --clin_lr 1e-2
+--streams roi --clin demo_mmse --cvseed 11 --fold 4 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin mmse --cvseed 11 --fold 4 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --cvseed 99 --fold 2 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo_mmse --cvseed 99 --fold 2 --seed 0 --clin_lr 1e-2
+--streams cnn --clin demo --cvseed 99 --fold 2 --seed 0 --clin_lr 1e-2
+--streams roi --clin demo --cvseed 99 --fold 2 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin none --cvseed 99 --fold 2 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stage_enc 0 --cvseed 99 --fold 2 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo --hier 0 --cvseed 99 --fold 2 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 1 --cvseed 99 --fold 2 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 2 --cvseed 99 --fold 2 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 3 --cvseed 99 --fold 2 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 12 --cvseed 99 --fold 2 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 23 --cvseed 99 --fold 2 --seed 0 --clin_lr 1e-2
+--streams cnn --clin demo_mmse --cvseed 99 --fold 2 --seed 0 --clin_lr 1e-2
+--streams roi --clin demo_mmse --cvseed 99 --fold 2 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin mmse --cvseed 99 --fold 2 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo --cvseed 99 --fold 3 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo_mmse --cvseed 99 --fold 3 --seed 0 --clin_lr 1e-2
+--streams cnn --clin demo --cvseed 99 --fold 3 --seed 0 --clin_lr 1e-2
+--streams roi --clin demo --cvseed 99 --fold 3 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin none --cvseed 99 --fold 3 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stage_enc 0 --cvseed 99 --fold 3 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo --hier 0 --cvseed 99 --fold 3 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 1 --cvseed 99 --fold 3 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 2 --cvseed 99 --fold 3 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 3 --cvseed 99 --fold 3 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 12 --cvseed 99 --fold 3 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 23 --cvseed 99 --fold 3 --seed 0 --clin_lr 1e-2
+--streams cnn --clin demo_mmse --cvseed 99 --fold 3 --seed 0 --clin_lr 1e-2
+--streams roi --clin demo_mmse --cvseed 99 --fold 3 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin mmse --cvseed 99 --fold 3 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo --cvseed 99 --fold 4 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo_mmse --cvseed 99 --fold 4 --seed 0 --clin_lr 1e-2
+--streams cnn --clin demo --cvseed 99 --fold 4 --seed 0 --clin_lr 1e-2
+--streams roi --clin demo --cvseed 99 --fold 4 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin none --cvseed 99 --fold 4 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stage_enc 0 --cvseed 99 --fold 4 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo --hier 0 --cvseed 99 --fold 4 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 1 --cvseed 99 --fold 4 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 2 --cvseed 99 --fold 4 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 3 --cvseed 99 --fold 4 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 12 --cvseed 99 --fold 4 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 23 --cvseed 99 --fold 4 --seed 0 --clin_lr 1e-2
+--streams cnn --clin demo_mmse --cvseed 99 --fold 4 --seed 0 --clin_lr 1e-2
+--streams roi --clin demo_mmse --cvseed 99 --fold 4 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin mmse --cvseed 99 --fold 4 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo --cvseed 99 --fold 0 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo_mmse --cvseed 99 --fold 0 --seed 1 --clin_lr 1e-2
+--streams cnn --clin demo --cvseed 99 --fold 0 --seed 1 --clin_lr 1e-2
+--streams roi --clin demo --cvseed 99 --fold 0 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin none --cvseed 99 --fold 0 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stage_enc 0 --cvseed 99 --fold 0 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --hier 0 --cvseed 99 --fold 0 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 1 --cvseed 99 --fold 0 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 2 --cvseed 99 --fold 0 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 3 --cvseed 99 --fold 0 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 12 --cvseed 99 --fold 0 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 23 --cvseed 99 --fold 0 --seed 1 --clin_lr 1e-2
+--streams cnn --clin demo_mmse --cvseed 99 --fold 0 --seed 1 --clin_lr 1e-2
+--streams roi --clin demo_mmse --cvseed 99 --fold 0 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin mmse --cvseed 99 --fold 0 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --cvseed 99 --fold 1 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo_mmse --cvseed 99 --fold 1 --seed 1 --clin_lr 1e-2
+--streams cnn --clin demo --cvseed 99 --fold 1 --seed 1 --clin_lr 1e-2
+--streams roi --clin demo --cvseed 99 --fold 1 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin none --cvseed 99 --fold 1 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stage_enc 0 --cvseed 99 --fold 1 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --hier 0 --cvseed 99 --fold 1 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 1 --cvseed 99 --fold 1 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 2 --cvseed 99 --fold 1 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 3 --cvseed 99 --fold 1 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 12 --cvseed 99 --fold 1 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 23 --cvseed 99 --fold 1 --seed 1 --clin_lr 1e-2
+--streams cnn --clin demo_mmse --cvseed 99 --fold 1 --seed 1 --clin_lr 1e-2
+--streams roi --clin demo_mmse --cvseed 99 --fold 1 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin mmse --cvseed 99 --fold 1 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --cvseed 99 --fold 2 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo_mmse --cvseed 99 --fold 2 --seed 1 --clin_lr 1e-2
+--streams cnn --clin demo --cvseed 99 --fold 2 --seed 1 --clin_lr 1e-2
+--streams roi --clin demo --cvseed 99 --fold 2 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin none --cvseed 99 --fold 2 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stage_enc 0 --cvseed 99 --fold 2 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --hier 0 --cvseed 99 --fold 2 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 1 --cvseed 99 --fold 2 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 2 --cvseed 99 --fold 2 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 3 --cvseed 99 --fold 2 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 12 --cvseed 99 --fold 2 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 23 --cvseed 99 --fold 2 --seed 1 --clin_lr 1e-2
+--streams cnn --clin demo_mmse --cvseed 99 --fold 2 --seed 1 --clin_lr 1e-2
+--streams roi --clin demo_mmse --cvseed 99 --fold 2 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin mmse --cvseed 99 --fold 2 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --cvseed 99 --fold 3 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo_mmse --cvseed 99 --fold 3 --seed 1 --clin_lr 1e-2
+--streams cnn --clin demo --cvseed 99 --fold 3 --seed 1 --clin_lr 1e-2
+--streams roi --clin demo --cvseed 99 --fold 3 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin none --cvseed 99 --fold 3 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stage_enc 0 --cvseed 99 --fold 3 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --hier 0 --cvseed 99 --fold 3 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 1 --cvseed 99 --fold 3 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 2 --cvseed 99 --fold 3 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 3 --cvseed 99 --fold 3 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 12 --cvseed 99 --fold 3 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 23 --cvseed 99 --fold 3 --seed 1 --clin_lr 1e-2
+--streams cnn --clin demo_mmse --cvseed 99 --fold 3 --seed 1 --clin_lr 1e-2
+--streams roi --clin demo_mmse --cvseed 99 --fold 3 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin mmse --cvseed 99 --fold 3 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --cvseed 99 --fold 4 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo_mmse --cvseed 99 --fold 4 --seed 1 --clin_lr 1e-2
+--streams cnn --clin demo --cvseed 99 --fold 4 --seed 1 --clin_lr 1e-2
+--streams roi --clin demo --cvseed 99 --fold 4 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin none --cvseed 99 --fold 4 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stage_enc 0 --cvseed 99 --fold 4 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --hier 0 --cvseed 99 --fold 4 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 1 --cvseed 99 --fold 4 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 2 --cvseed 99 --fold 4 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 3 --cvseed 99 --fold 4 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 12 --cvseed 99 --fold 4 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 23 --cvseed 99 --fold 4 --seed 1 --clin_lr 1e-2
+--streams cnn --clin demo_mmse --cvseed 99 --fold 4 --seed 1 --clin_lr 1e-2
+--streams roi --clin demo_mmse --cvseed 99 --fold 4 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin mmse --cvseed 99 --fold 4 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --cvseed 11 --fold 0 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo_mmse --cvseed 11 --fold 0 --seed 0 --clin_lr 1e-2
+--streams cnn --clin demo --cvseed 11 --fold 0 --seed 0 --clin_lr 1e-2
+--streams roi --clin demo --cvseed 11 --fold 0 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin none --cvseed 11 --fold 0 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stage_enc 0 --cvseed 11 --fold 0 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo --hier 0 --cvseed 11 --fold 0 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 1 --cvseed 11 --fold 0 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 2 --cvseed 11 --fold 0 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 3 --cvseed 11 --fold 0 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 12 --cvseed 11 --fold 0 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 23 --cvseed 11 --fold 0 --seed 0 --clin_lr 1e-2
+--streams cnn --clin demo_mmse --cvseed 11 --fold 0 --seed 0 --clin_lr 1e-2
+--streams roi --clin demo_mmse --cvseed 11 --fold 0 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin mmse --cvseed 11 --fold 0 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo --cvseed 11 --fold 1 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo_mmse --cvseed 11 --fold 1 --seed 0 --clin_lr 1e-2
+--streams cnn --clin demo --cvseed 11 --fold 1 --seed 0 --clin_lr 1e-2
+--streams roi --clin demo --cvseed 11 --fold 1 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin none --cvseed 11 --fold 1 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stage_enc 0 --cvseed 11 --fold 1 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo --hier 0 --cvseed 11 --fold 1 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 1 --cvseed 11 --fold 1 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 2 --cvseed 11 --fold 1 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 3 --cvseed 11 --fold 1 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 12 --cvseed 11 --fold 1 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 23 --cvseed 11 --fold 1 --seed 0 --clin_lr 1e-2
+--streams cnn --clin demo_mmse --cvseed 11 --fold 1 --seed 0 --clin_lr 1e-2
+--streams roi --clin demo_mmse --cvseed 11 --fold 1 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin mmse --cvseed 11 --fold 1 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo --cvseed 11 --fold 2 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo_mmse --cvseed 11 --fold 2 --seed 0 --clin_lr 1e-2
+--streams cnn --clin demo --cvseed 11 --fold 2 --seed 0 --clin_lr 1e-2
+--streams roi --clin demo --cvseed 11 --fold 2 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin none --cvseed 11 --fold 2 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stage_enc 0 --cvseed 11 --fold 2 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo --hier 0 --cvseed 11 --fold 2 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 1 --cvseed 11 --fold 2 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 2 --cvseed 11 --fold 2 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 3 --cvseed 11 --fold 2 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 12 --cvseed 11 --fold 2 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 23 --cvseed 11 --fold 2 --seed 0 --clin_lr 1e-2
+--streams cnn --clin demo_mmse --cvseed 11 --fold 2 --seed 0 --clin_lr 1e-2
+--streams roi --clin demo_mmse --cvseed 11 --fold 2 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin mmse --cvseed 11 --fold 2 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo --cvseed 11 --fold 3 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo_mmse --cvseed 11 --fold 3 --seed 0 --clin_lr 1e-2
+--streams cnn --clin demo --cvseed 11 --fold 3 --seed 0 --clin_lr 1e-2
+--streams roi --clin demo --cvseed 11 --fold 3 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin none --cvseed 11 --fold 3 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stage_enc 0 --cvseed 11 --fold 3 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo --hier 0 --cvseed 11 --fold 3 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 1 --cvseed 11 --fold 3 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 2 --cvseed 11 --fold 3 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 3 --cvseed 11 --fold 3 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 12 --cvseed 11 --fold 3 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 23 --cvseed 11 --fold 3 --seed 0 --clin_lr 1e-2
+--streams cnn --clin demo_mmse --cvseed 11 --fold 3 --seed 0 --clin_lr 1e-2
+--streams roi --clin demo_mmse --cvseed 11 --fold 3 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin mmse --cvseed 11 --fold 3 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo --cvseed 11 --fold 4 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo_mmse --cvseed 11 --fold 4 --seed 0 --clin_lr 1e-2
+--streams cnn --clin demo --cvseed 11 --fold 4 --seed 0 --clin_lr 1e-2
+--streams roi --clin demo --cvseed 11 --fold 4 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin none --cvseed 11 --fold 4 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stage_enc 0 --cvseed 11 --fold 4 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo --hier 0 --cvseed 11 --fold 4 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 1 --cvseed 11 --fold 4 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 2 --cvseed 11 --fold 4 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 3 --cvseed 11 --fold 4 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 12 --cvseed 11 --fold 4 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 23 --cvseed 11 --fold 4 --seed 0 --clin_lr 1e-2
+--streams cnn --clin demo_mmse --cvseed 11 --fold 4 --seed 0 --clin_lr 1e-2
+--streams roi --clin demo_mmse --cvseed 11 --fold 4 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin mmse --cvseed 11 --fold 4 --seed 0 --clin_lr 1e-2
+--streams cnn+roi --clin demo --cvseed 11 --fold 0 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo_mmse --cvseed 11 --fold 0 --seed 1 --clin_lr 1e-2
+--streams cnn --clin demo --cvseed 11 --fold 0 --seed 1 --clin_lr 1e-2
+--streams roi --clin demo --cvseed 11 --fold 0 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin none --cvseed 11 --fold 0 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stage_enc 0 --cvseed 11 --fold 0 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --hier 0 --cvseed 11 --fold 0 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 1 --cvseed 11 --fold 0 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 2 --cvseed 11 --fold 0 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 3 --cvseed 11 --fold 0 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 12 --cvseed 11 --fold 0 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 23 --cvseed 11 --fold 0 --seed 1 --clin_lr 1e-2
+--streams cnn --clin demo_mmse --cvseed 11 --fold 0 --seed 1 --clin_lr 1e-2
+--streams roi --clin demo_mmse --cvseed 11 --fold 0 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin mmse --cvseed 11 --fold 0 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --cvseed 11 --fold 1 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo_mmse --cvseed 11 --fold 1 --seed 1 --clin_lr 1e-2
+--streams cnn --clin demo --cvseed 11 --fold 1 --seed 1 --clin_lr 1e-2
+--streams roi --clin demo --cvseed 11 --fold 1 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin none --cvseed 11 --fold 1 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stage_enc 0 --cvseed 11 --fold 1 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --hier 0 --cvseed 11 --fold 1 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 1 --cvseed 11 --fold 1 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 2 --cvseed 11 --fold 1 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 3 --cvseed 11 --fold 1 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 12 --cvseed 11 --fold 1 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 23 --cvseed 11 --fold 1 --seed 1 --clin_lr 1e-2
+--streams cnn --clin demo_mmse --cvseed 11 --fold 1 --seed 1 --clin_lr 1e-2
+--streams roi --clin demo_mmse --cvseed 11 --fold 1 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin mmse --cvseed 11 --fold 1 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --cvseed 11 --fold 2 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo_mmse --cvseed 11 --fold 2 --seed 1 --clin_lr 1e-2
+--streams cnn --clin demo --cvseed 11 --fold 2 --seed 1 --clin_lr 1e-2
+--streams roi --clin demo --cvseed 11 --fold 2 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin none --cvseed 11 --fold 2 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stage_enc 0 --cvseed 11 --fold 2 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --hier 0 --cvseed 11 --fold 2 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 1 --cvseed 11 --fold 2 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 2 --cvseed 11 --fold 2 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 3 --cvseed 11 --fold 2 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 12 --cvseed 11 --fold 2 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 23 --cvseed 11 --fold 2 --seed 1 --clin_lr 1e-2
+--streams cnn --clin demo_mmse --cvseed 11 --fold 2 --seed 1 --clin_lr 1e-2
+--streams roi --clin demo_mmse --cvseed 11 --fold 2 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin mmse --cvseed 11 --fold 2 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --cvseed 11 --fold 3 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo_mmse --cvseed 11 --fold 3 --seed 1 --clin_lr 1e-2
+--streams cnn --clin demo --cvseed 11 --fold 3 --seed 1 --clin_lr 1e-2
+--streams roi --clin demo --cvseed 11 --fold 3 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin none --cvseed 11 --fold 3 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stage_enc 0 --cvseed 11 --fold 3 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --hier 0 --cvseed 11 --fold 3 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 1 --cvseed 11 --fold 3 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 2 --cvseed 11 --fold 3 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 3 --cvseed 11 --fold 3 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 12 --cvseed 11 --fold 3 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 23 --cvseed 11 --fold 3 --seed 1 --clin_lr 1e-2
+--streams cnn --clin demo_mmse --cvseed 11 --fold 3 --seed 1 --clin_lr 1e-2
+--streams roi --clin demo_mmse --cvseed 11 --fold 3 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin mmse --cvseed 11 --fold 3 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --cvseed 11 --fold 4 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo_mmse --cvseed 11 --fold 4 --seed 1 --clin_lr 1e-2
+--streams cnn --clin demo --cvseed 11 --fold 4 --seed 1 --clin_lr 1e-2
+--streams roi --clin demo --cvseed 11 --fold 4 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin none --cvseed 11 --fold 4 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stage_enc 0 --cvseed 11 --fold 4 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --hier 0 --cvseed 11 --fold 4 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 1 --cvseed 11 --fold 4 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 2 --cvseed 11 --fold 4 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 3 --cvseed 11 --fold 4 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 12 --cvseed 11 --fold 4 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin demo --stages 23 --cvseed 11 --fold 4 --seed 1 --clin_lr 1e-2
+--streams cnn --clin demo_mmse --cvseed 11 --fold 4 --seed 1 --clin_lr 1e-2
+--streams roi --clin demo_mmse --cvseed 11 --fold 4 --seed 1 --clin_lr 1e-2
+--streams cnn+roi --clin mmse --cvseed 11 --fold 4 --seed 1 --clin_lr 1e-2
