@@ -1,6 +1,6 @@
 # Notices
 
-This repository contains no participant data. The components below are third-party material or are derived from it, and keep their own terms.
+This repository contains no participant data. The [MIT License](LICENSE) covers the authors' own code and documentation. It does not cover the components below, which are third-party material or are derived from it and keep their own terms.
 
 | Component | Where | Terms |
 |---|---|---|

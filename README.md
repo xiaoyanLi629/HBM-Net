@@ -3943,4 +3943,4 @@ This work was supported by the Young Elite Scientists Sponsorship Program of the
 
 ## Terms
 
-Research code, not a medical device. No open-source licence has been chosen for the code yet; please ask the authors before reusing it. Third-party components and the 3D assets carry their own terms, listed in [NOTICE.md](NOTICE.md).
+Research code, not a medical device. The authors' code and documentation are released under the [MIT License](LICENSE). Third-party components and the 3D assets derived from them are not covered by it and keep their own terms, listed in [NOTICE.md](NOTICE.md). The licence grants no rights to the OASIS or ADNI data, which are governed by their own agreements.
