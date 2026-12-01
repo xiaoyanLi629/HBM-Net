@@ -3829,6 +3829,7 @@ flowchart LR
 |---|---|---|
 | OASIS-1 (cross-sectional) | https://sites.wustl.edu/oasisbrains/ | `data/OASIS/` with the unpacked `disc*/` folders and the demographics `.xlsx` |
 | ADNI | LONI IDA, collection "ADNI1: Complete 1Yr 1.5T" (all NIfTI zip files and the metadata zip) | any folder; passed to `r1_adni_select.py` |
+| ADNI, multi-visit (control experiment only) | LONI IDA, collection "ADNI1: Complete 2Yr 3T" (NIfTI files and the CSV) | `data/ADNI/`: the CSV, plus each unzipped download in a folder whose name contains `ADNI1_Complete`, with its `ADNI/` directory inside |
 
 Python 3.10 and `pip install -r requirements.txt`. The study used NVIDIA RTX 5090 GPUs. `HBMNET_ROOT` (default: the repository root) holds `data/` and `results/`; `HBMNET_SCRATCH` holds large temporary caches.
 
@@ -3898,11 +3899,28 @@ python figures/result_figures.py                   # result figures -> results/f
 
 </details>
 
+<details><summary><strong>4. Control experiment on subject leakage</strong></summary>
+
+The paper contrasts two ways of splitting a multi-visit ADNI subset (84 subjects, 305 scans). Put the multi-visit collection into `data/ADNI/`, then:
+
+```bash
+python code/build_adni_multivisit_cache.py     # writes results/adni_cached_data.pt (participant-level: keep it private)
+python code/run_hbmnet_adni.py                 # scans split at random, stopping epoch chosen on the test fold
+python code/run_hbmnet_adni_grouped.py         # subjects kept in one fold, separate validation split
+python code/run_baselines_adni.py
+python code/run_baselines_adni_grouped.py
+```
+
+`HBMNET_NUM_GPUS` and `HBMNET_WORKERS_PER_GPU` set the parallelism. These scripts train the earlier implementation in `code/hbmnet.py`, not the final model; they exist to show the effect of the split, not to estimate diagnostic performance. The random-split runs date from April 2026 and some shared code changed afterwards, so retrained numbers may differ.
+
+</details>
+
 ### What reproduces exactly
 
 - **Folds** are fixed by the subject order that the cohort scripts produce and by the seeds in the training scripts. For the cohorts used in the paper, regenerating them gave the same test folds as all stored runs.
 - **ADNI quality control** relies on non-linear registration, which is not bit-exact across runs, so the set of scans rejected by the label-free rule (11 of 639 in the paper) may differ slightly, and with it the folds.
 - **Predictions** come from GPU training, which is not bit-exact; retrained models give close but not identical numbers.
+- **The multi-visit cache** of the control experiment rebuilds identically from the same download (all 305 scans checked).
 
 ### Names used in the code
 
