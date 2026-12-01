@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://xiaoyanli629.github.io/HBM-Net/">
+  <a href="https://lixiaoyan629.com/HBM-Net/">
     <img src="assets/brain_stages.gif" width="920" alt="A rotating 3D brain highlighting in turn the Braak I–II, III–IV and V–VI region groups, with the test AUC obtained when the model sees only that group">
   </a>
 </p>
@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <a href="https://xiaoyanli629.github.io/HBM-Net/"><strong>Open the interactive 3D companion</strong></a>
+  <a href="https://lixiaoyan629.com/HBM-Net/"><strong>Open the interactive 3D companion</strong></a>
   &nbsp;&nbsp;|&nbsp;&nbsp; <a href="#what-the-evidence-says">Results</a>
   &nbsp;&nbsp;|&nbsp;&nbsp; <a href="#reproduce">Reproduce</a>
   &nbsp;&nbsp;|&nbsp;&nbsp; <a href="PROTOCOL.md">Evaluation protocol</a>
@@ -37,9 +37,9 @@ The anatomical correspondence is fixed by the atlas, not learned. The grouping i
 
 ## Look at the anatomy
 
-[![Preview of the interactive companion page](assets/site_preview.png)](https://xiaoyanli629.github.io/HBM-Net/)
+[![Preview of the interactive companion page](assets/site_preview.png)](https://lixiaoyan629.com/HBM-Net/)
 
-The [interactive companion](https://xiaoyanli629.github.io/HBM-Net/) lets you rotate the brain, switch region groups, read region names, try the fusion rule, split a toy cohort with and without subject leakage, and browse every result with its confidence interval.
+The [interactive companion](https://lixiaoyan629.com/HBM-Net/) lets you rotate the brain, switch region groups, read region names, try the fusion rule, split a toy cohort with and without subject leakage, and browse every result with its confidence interval.
 
 You can also turn the model below right here on GitHub: the two hippocampi, which belong to the stage I–II group (the four regions of that group alone were not distinguishable from all 102 regions). Larger surfaces are in [`assets/3d/`](assets/3d/): [left cortex](assets/3d/cortex_left.stl), [right cortex](assets/3d/cortex_right.stl), [deep structures](assets/3d/deep_structures.stl).
 
