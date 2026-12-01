@@ -110,3 +110,9 @@ footer{max-width:1180px;margin:48px auto 0;padding:20px 16px 40px;border-top:1px
 }
 @media (max-width:620px){.top{flex-wrap:wrap;gap:4px 12px;justify-content:space-between}.top nav{order:3;flex-basis:100%;gap:0;justify-content:space-between}.top nav a{font-size:13px}html{scroll-padding-top:84px}.top .brand{font-size:16px}h2{font-size:25px}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+/* embedded in another page (?embed=1): that page already provides the title and the footer */
+.embed .brand,.embed #theme,.embed footer{display:none}
+.embed .stage{min-height:calc(100vh - 44px)}
+.embed section:not(.stage){padding-top:32px}
+.embed section:last-of-type{padding-bottom:32px}

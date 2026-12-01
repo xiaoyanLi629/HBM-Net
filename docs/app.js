@@ -3,6 +3,9 @@
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 
+// inside a frame, outside links must leave the frame
+if (document.documentElement.classList.contains('embed')) $$('a[href^="http"]').forEach(a => { a.target = '_blank'; a.rel = 'noopener'; });
+
 // ---------------------------------------------------------------- theme
 $('#theme').addEventListener('click', () => {
   const dark = document.documentElement.dataset.theme
