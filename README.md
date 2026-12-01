@@ -7,7 +7,7 @@
 <h1 align="center">HBM-Net: A Hierarchical Brain-Aware Multimodal Network for Alzheimer's Disease Diagnosis by Integrating MRI Patterns and Clinical Indicators</h1>
 
 <p align="center">
-  Xiaoyan Li, Cuicui Jiang, Liwen Xu, Jiaoping Chen, Zijing Chen, Yutong Wang, Dongyuan Zhang, Juanjuan Ye<br>
+  Xiaoyan Li, Cuicui Jiang, Liwen Xu, Zijing Chen, Yutong Wang, Dongyuan Zhang, Juanjuan Ye, Jiaoping Chen<br>
   Accepted by <em>CAAI Artificial Intelligence Research</em>, 2026
 </p>
 
@@ -3934,7 +3934,7 @@ This work was supported by the Young Elite Scientists Sponsorship Program of the
 ```bibtex
 @article{li2026hbmnet,
   title   = {{HBM-Net}: A Hierarchical Brain-Aware Multimodal Network for Alzheimer's Disease Diagnosis by Integrating {MRI} Patterns and Clinical Indicators},
-  author  = {Li, Xiaoyan and Jiang, Cuicui and Xu, Liwen and Chen, Jiaoping and Chen, Zijing and Wang, Yutong and Zhang, Dongyuan and Ye, Juanjuan},
+  author  = {Li, Xiaoyan and Jiang, Cuicui and Xu, Liwen and Chen, Zijing and Wang, Yutong and Zhang, Dongyuan and Ye, Juanjuan and Chen, Jiaoping},
   journal = {CAAI Artificial Intelligence Research},
   year    = {2026},
   note    = {Accepted}
