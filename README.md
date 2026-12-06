@@ -8,7 +8,7 @@
 
 <p align="center">
   Xiaoyan Li, Cuicui Jiang, Liwen Xu, Zijing Chen, Yutong Wang, Dongyuan Zhang, Juanjuan Ye, Jiaoping Chen<br>
-  Accepted by <em>CAAI Artificial Intelligence Research</em>, 2026
+  Published online in <em>CAAI Artificial Intelligence Research</em>, 2026 &nbsp;|&nbsp; <a href="https://doi.org/10.26599/AIR.2026.9150018">doi:10.26599/AIR.2026.9150018</a>
 </p>
 
 <p align="center">
@@ -3955,7 +3955,7 @@ This work was supported by the Young Elite Scientists Sponsorship Program of the
   author  = {Li, Xiaoyan and Jiang, Cuicui and Xu, Liwen and Chen, Zijing and Wang, Yutong and Zhang, Dongyuan and Ye, Juanjuan and Chen, Jiaoping},
   journal = {CAAI Artificial Intelligence Research},
   year    = {2026},
-  note    = {Accepted}
+  doi     = {10.26599/AIR.2026.9150018}
 }
 ```
 
